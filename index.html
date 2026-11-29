@@ -81,6 +81,7 @@ h1{font:400 clamp(46px,12.2vw,96px)/.98 var(--serif);letter-spacing:-.018em}
 .d-p{margin-top:10px;color:#FFE0C2;background:rgba(255,224,194,.06);box-shadow:inset 0 0 0 1.5px rgba(255,200,160,.45)}
 .d-y{color:var(--teal-a);background:rgba(55,212,194,.06);box-shadow:inset 0 0 0 1.5px rgba(55,212,194,.4);cursor:default}
 .d-y svg{display:none}
+.app .d-y{margin-top:10px}
 .d-y::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);animation:nabiz 2.2s infinite}
 @keyframes nabiz{0%{box-shadow:0 0 0 0 rgba(55,212,194,.6)}70%,100%{box-shadow:0 0 0 9px rgba(55,212,194,0)}}
 a.dugme[href]:active{transform:scale(.975)}
@@ -205,7 +206,8 @@ a.dugme[href]:active{transform:scale(.975)}
       </div>
       <p class="app-yazi">Kısa hikâyeler ve sorularla İslam tarihi, adım adım.</p>
       <ul class="etiket"><li>Siyer</li><li>Peygamberler</li><li>Sahabe</li><li>Kıssalar</li></ul>
-      <a class="dugme d-y" data-tarih aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span>Çok yakında App Store’da</span></a>
+      <a class="dugme d-t" href="https://apps.apple.com/app/id6835828332"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
+      <span class="dugme d-y">Google Play’de çok yakında</span>
     </article>
   </section>
 
@@ -235,8 +237,8 @@ a.dugme[href]:active{transform:scale(.975)}
     </div>
   </section>
 
-  <section class="bolum kap" id="islam-tarihi" aria-labelledby="h-tarih">
-    <div class="tarih-ic rv">
+  <section class="bolum" id="islam-tarihi" aria-labelledby="h-tarih">
+    <div class="kap"><div class="tarih-ic rv">
       <div>
         <p class="ust-not">Hüccet: İslam Tarihi</p>
         <h2 class="bas" id="h-tarih">Tarih, <em class="al-t">hikâye hikâye</em></h2>
@@ -256,6 +258,23 @@ a.dugme[href]:active{transform:scale(.975)}
         <div class="adim"><i></i><i></i><i></i></div>
         <div class="test-ic"></div>
       </div>
+    </div></div>
+    <div class="serit rv" tabindex="0" aria-label="İslam Tarihi görselleri">
+      <figure><img src="/a/tarih/01.webp" width="600" height="1304" alt="Hüccet: İslam Tarihi: kapak"></figure>
+      <figure><img src="/a/tarih/02.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: yolculuk"></figure>
+      <figure><img src="/a/tarih/03.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: hikâye"></figure>
+      <figure><img src="/a/tarih/04.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: soru"></figure>
+      <figure><img src="/a/tarih/05.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: bilgi kartları"></figure>
+      <figure><img src="/a/tarih/06.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: okuma"></figure>
+      <figure><img src="/a/tarih/07.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: her gün"></figure>
+      <figure><img src="/a/tarih/08.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: seri"></figure>
+      <figure><img src="/a/tarih/09.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: widget"></figure>
+    </div>
+    <div class="kap serit-alt">
+      <a class="dugme d-t" href="https://apps.apple.com/app/id6835828332"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
+      <span class="dugme d-y">Google Play’de çok yakında</span>
+      <button class="ok" type="button" data-ok="-1" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="ok" type="button" data-ok="1" aria-label="İleri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
   </section>
 </main>
@@ -306,19 +325,16 @@ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(
 else rv.forEach(e=>e.classList.add('gor'));
 
 /* gallery arrows (desktop) */
-const sr=document.querySelector('.serit');
-document.querySelectorAll('[data-ok]').forEach(b=>b.addEventListener('click',()=>{const f=sr.querySelector('figure');sr.scrollBy({left:+b.dataset.ok*(f.offsetWidth+12)*2,behavior:az?'auto':'smooth'})}));
+document.querySelectorAll('[data-ok]').forEach(b=>b.addEventListener('click',()=>{const sr=b.closest('section').querySelector('.serit'),f=sr.querySelector('figure');sr.scrollBy({left:+b.dataset.ok*(f.offsetWidth+12)*2,behavior:az?'auto':'smooth'})}));
 
-/* live store data: Hüccet rating, İslam Tarihi availability */
-const HID=6792460518,TID=6835828332;let tarihCanli=false;
-const canli=el=>{if(!tarihCanli)return;el.href='https://apps.apple.com/app/id'+TID;el.classList.replace('d-y','d-t');el.removeAttribute('aria-disabled');el.querySelector('span').textContent='App Store’dan indir'};
+/* live store data: Hüccet rating */
+const HID=6792460518;
 window.magaza=r=>{for(const a of (r&&r.results)||[]){
-  if(a.trackId===TID){tarihCanli=true;document.querySelectorAll('[data-tarih]').forEach(canli)}
   if(a.trackId===HID&&a.userRatingCount>=10){const p=document.querySelector('[data-puan]');
     p.querySelector('b').textContent=(Math.round(a.averageUserRating*10)/10).toLocaleString('tr-TR',{minimumFractionDigits:1});
     p.querySelector('span').textContent=a.userRatingCount.toLocaleString('tr-TR')}
 }};
-const j=document.createElement('script');j.async=true;j.src='https://itunes.apple.com/lookup?id='+HID+','+TID+'&country=tr&callback=magaza';document.body.append(j);
+const j=document.createElement('script');j.async=true;j.src='https://itunes.apple.com/lookup?id='+HID+'&country=tr&callback=magaza';document.body.append(j);
 
 /* mini quiz — questions copied from the app (assets/icerik/dersler.json); first option is the right one */
 const Q=[
@@ -348,7 +364,7 @@ function cevap(b,ok){
 }
 function son(){
   yeni();sayac.textContent='';
-  const d=el('a','dugme d-y',null);d.dataset.tarih='';d.setAttribute('aria-disabled','true');d.append(el('span',null,'Çok yakında App Store’da'));canli(d);
+  const d=el('a','dugme d-t','App Store’dan indir');d.href='https://apps.apple.com/app/id6835828332';
   const r=el('button','yeniden','Baştan başla');r.type='button';r.onclick=()=>{n=0;dogru=0;soru()};
   ic.append(el('p','skor',dogru+'/'+Q.length),el('p','soru',dogru===Q.length?'Maşallah, hepsini bildin!':'Her ders yeni bir şey öğretir.'),el('p','sonuc','Uygulamada bunun gibi 1.340 soru var.'),d,r);
 }
