@@ -1,19 +1,19 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" class="nojs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Hüccet: ismin, ayetin, namaz vaktin kilit ekranında</title>
-<meta name="description" content="Hüccet ile isminin Arapçası, süsler, günün ayeti ve namaz vakti kilit ekranında; pencerede bekleyen kedi ve zikirmatik ana ekranında. Yanında iki uygulama daha: LingoVe ile kilit ekranından dil öğren, Hüccet: İslam Tarihi ile tarihi hikâye hikâye oku.">
+<title>Hüccet ve LingoVe: sana değer katacak üç uygulama</title>
+<meta name="description" content="Hüccet ile Kur’an mucizeleri, matematiksel sistem, peygamberlik delilleri ve sana özel bir kilit ekranı; Hüccet: İslam Tarihi ile tarihi hikâye gibi oku; LingoVe ile kilit ekranında İngilizce, Almanca ve Arapça öğren.">
 <link rel="canonical" href="https://huccet00-create.github.io/">
-<meta name="theme-color" content="#120926">
+<meta name="theme-color" content="#0F0821">
 <meta name="color-scheme" content="dark">
 <meta name="darkreader-lock">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:site_name" content="Hüccet">
-<meta property="og:title" content="İsmin, ayetin, vaktin. Hepsi kilit ekranında.">
-<meta property="og:description" content="Hüccet ile kilit ekranını kendine göre yap. Yanında dil öğrenmek ve İslam tarihini okumak için iki uygulama daha var.">
+<meta property="og:site_name" content="Hüccet · LingoVe">
+<meta property="og:title" content="Hüccet ve LingoVe uygulamaları">
+<meta property="og:description" content="Biri inancına, biri tarih bilgine, biri yabancı diline. İhtiyacına göre seç.">
 <meta property="og:url" content="https://huccet00-create.github.io/">
 <meta property="og:image" content="https://huccet00-create.github.io/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
@@ -22,386 +22,421 @@
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/a/yazi/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/a/yazi/ruqaa.woff2" as="font" type="font/woff2" crossorigin>
-<script>/* show only the store the visitor can use; desktop sees both */
-{const u=navigator.userAgent;document.documentElement.className=/android/i.test(u)?'droid':/iphone|ipad|ipod/i.test(u)?'ios':''}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"Hüccet","url":"https://huccet00-create.github.io/","inLanguage":"tr"},{"@context":"https://schema.org","@type":"MobileApplication","name":"Hüccet: Kur’an","operatingSystem":"iOS, Android","url":"https://apps.apple.com/app/id6792460518","sameAs":"https://play.google.com/store/apps/details?id=com.huccet.app","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}},{"@context":"https://schema.org","@type":"MobileApplication","name":"LingoVe","operatingSystem":"iOS","applicationCategory":"EducationalApplication","url":"https://apps.apple.com/app/id6819282813","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}},{"@context":"https://schema.org","@type":"MobileApplication","name":"Hüccet: İslam Tarihi","operatingSystem":"iOS","applicationCategory":"EducationalApplication","url":"https://apps.apple.com/app/id6835828332","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}}]</script>
+<link rel="preload" href="/a/yazi/instrument-serif-italik.woff2" as="font" type="font/woff2" crossorigin>
+<script>{const u=navigator.userAgent;document.documentElement.className='js'+(/android/i.test(u)?' droid':/iphone|ipad|ipod/i.test(u)?' ios':'')}</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"Hüccet","url":"https://huccet00-create.github.io/","inLanguage":"tr"},{"@context":"https://schema.org","@type":"MobileApplication","name":"Hüccet: Kur’an","operatingSystem":"iOS, Android","url":"https://apps.apple.com/app/id6792460518","sameAs":"https://play.google.com/store/apps/details?id=com.huccet.app","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}},{"@context":"https://schema.org","@type":"MobileApplication","name":"Hüccet: İslam Tarihi","operatingSystem":"iOS","applicationCategory":"EducationalApplication","url":"https://apps.apple.com/app/id6835828332","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}},{"@context":"https://schema.org","@type":"MobileApplication","name":"LingoVe","operatingSystem":"iOS","applicationCategory":"EducationalApplication","url":"https://apps.apple.com/app/id6819282813","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}}]</script>
 <style>
 @font-face{font-family:"Instrument Serif";src:url(/a/yazi/instrument-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(/a/yazi/instrument-serif-italik.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:Ruqaa;src:url(/a/yazi/ruqaa.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Inter;src:url(/a/yazi/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Inter;src:url(/a/yazi/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:Ruqaa;src:url(/a/yazi/ruqaa.woff2) format("woff2");font-display:swap}
-:root{--gece:#120926;--krem:#F7F1E8;--altin:#F3CD95;--soluk:#C6B8E4;--serif:"Instrument Serif","Iowan Old Style",Georgia,serif;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--sf:-apple-system,BlinkMacSystemFont,Inter,Roboto,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
-*,*::before,*::after{box-sizing:border-box;min-width:0}
+:root{--gece:#0F0821;--altin:#F0C896;--lavanta:#B6A6DC;--krem:#F5F0E8;--teal:#37D4C2;--teal-a:#9AF2E6;--teal-s:#A0AACD;--lila:#C9B2FF;--lila-a:#E6DAFF;--lila-s:#B4ACD6;
+--serif:"Instrument Serif","Iowan Old Style",Georgia,serif;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--kap:1080px;--ease:cubic-bezier(.2,.7,.2,1)}
+*,*::before,*::after{box-sizing:border-box}
 html{background:var(--gece);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--gece);color:var(--krem);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-h1,h2,h3,p,figure{margin:0}
-h1,h2,h3{font-weight:400;font-family:var(--serif);text-wrap:balance}
-h1{font-size:clamp(47px,12.6vw,88px);line-height:.98;letter-spacing:-.018em}
-h2{font-size:clamp(40px,10.4vw,68px);line-height:1;letter-spacing:-.015em}
-h3{font-size:clamp(29px,7.6vw,36px);line-height:1.05}
-p{text-wrap:pretty}
+body{margin:0;min-height:100svh;background:var(--gece);color:var(--krem);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,p,ul,figure{margin:0}
 img{display:block;max-width:100%}
 a{color:inherit}
-button,input{font:inherit;color:inherit}
-.kap{width:min(100% - 36px,1120px);margin-inline:auto}
-.ilk{color:var(--soluk);font-size:clamp(17px,4.5vw,20px);max-width:34em}
-:focus-visible{outline:2px solid var(--altin);outline-offset:3px}
+em{font-style:italic}
+.kap{width:min(100% - 32px,var(--kap));margin-inline:auto}
 
-/* buttons */
-.dugmeler{display:flex;flex-wrap:wrap;gap:10px}
-.dugme{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font:600 17px/1 var(--sans);text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:transform .18s,filter .3s;color:var(--d-y,#2A1546);background:var(--d-z,linear-gradient(180deg,#FFE3C4,#F1B080))}
-.dugme svg{width:20px;height:20px;flex:none}
-.dugme:active{transform:scale(.97)}
-.s-g{color:var(--d-k,#FFE0C2);background:none;box-shadow:inset 0 0 0 1.5px currentColor}
-.droid .s-g:not(.yak){color:var(--d-y,#2A1546);background:var(--d-z,linear-gradient(180deg,#FFE3C4,#F1B080));box-shadow:none}
-.yak{opacity:.85;font-weight:400}
-.droid .s-a,.ios .s-g{display:none}
-@media (hover:hover){a.dugme:hover{transform:translateY(-2px);filter:brightness(1.06)}}
-
-/* phone */
-.tel{position:relative;width:min(76vw,292px);aspect-ratio:9/18.6;margin-inline:auto;padding:8px;border-radius:50px;background:#07040E;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.22),0 50px 90px -30px rgba(0,0,0,.85)}
-.ekr{position:relative;height:100%;border-radius:42px;overflow:hidden;container-type:inline-size;background:#1A1238 center/cover;color:#fff;text-align:center;font-family:var(--sf)}
-.ekr::before{content:"";position:absolute;z-index:2;left:50%;top:3.2cqw;width:30cqw;height:8.6cqw;margin-left:-15cqw;border-radius:99px;background:#000}
-.gun{display:flex;justify-content:center;align-items:center;gap:1.6cqw;padding-top:17cqw;font-size:4.7cqw;font-weight:600;line-height:1}
-.gun svg{width:4cqw;height:4cqw}
-.saat{margin-top:1.5cqw;font-size:26cqw;font-weight:600;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.sira{display:flex;gap:2.4cqw;margin:4cqw 5cqw 0}
-.w{display:grid;place-items:center;flex:none;width:18.5cqw;height:18.5cqw;border-radius:50%;background:rgba(18,9,38,.42)}
-.w img{width:80%}
-.w-ayet{flex:1;width:auto;border-radius:4.5cqw;padding:0 3cqw;place-items:center start;align-content:center;text-align:left;font-size:3.6cqw;line-height:1.3}
-.w-ayet b{font-weight:600}
-
-/* Hüccet */
-.gok{position:absolute;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 760px at 50% -120px,#4A2F8C 0%,rgba(74,47,140,0) 100%)}
+/* sky */
+.gok{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(130% 60% at 50% -8%,#3B2672 0%,rgba(59,38,114,0) 62%),linear-gradient(180deg,#0F0821 0%,#170C30 45%,#1F1040 100%)}
 .gok canvas{position:absolute;left:0;top:0;width:100%}
-.ust{display:flex;align-items:center;justify-content:space-between;padding-top:calc(env(safe-area-inset-top) + 18px)}
-.marka{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 27px/1 var(--serif)}
-.marka img{width:36px;height:36px;border-radius:10px}
-.ust nav{display:flex;gap:18px;font-size:15px}
-.ust nav a{padding:12px 0;color:var(--soluk);text-decoration:none}
-.kahraman{display:grid;gap:44px;padding:36px 0 0}
-.kahraman .ilk{margin-top:18px}
-.kahraman .dugmeler{margin-top:26px}
-.puan{margin-top:16px;font-size:15px;color:var(--soluk);font-variant-numeric:tabular-nums}
-.puan b{color:var(--altin);font-weight:600}
-.dene{text-align:center}
-.dene label{display:block;font:400 25px/1.15 var(--serif)}
-.dene input{width:min(100%,292px);height:56px;margin:12px 0 26px;padding:0 24px;border:0;border-radius:999px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1.5px rgba(243,205,149,.6);font-size:18px;text-align:center}
-.dene input::placeholder{color:rgba(247,241,232,.6)}
-.hat{position:absolute;inset:auto 0 24%;text-shadow:0 2px 18px rgba(0,0,0,.45)}
-.hat b{display:block;font:400 31cqw/1.35 Ruqaa,"Geeza Pro",serif;white-space:nowrap}
-.hat span{display:block;margin-top:1cqw;font:400 4.4cqw/1 var(--sf);letter-spacing:.34em;text-indent:.34em}
-.susler{display:grid;grid-template-columns:repeat(4,62px);justify-content:center;gap:10px;margin-top:14px}
-.susler button{height:62px;padding:5px;border:0;border-radius:50%;background:rgba(255,255,255,.09);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .3s,box-shadow .3s,transform .15s}
-.susler button:active{transform:scale(.92)}
-.susler [aria-pressed=true]{background:rgba(243,205,149,.2);box-shadow:inset 0 0 0 2px var(--altin)}
-.sus-ad{margin-top:28px;font:400 25px/1.15 var(--serif)}
-.dene small{display:block;max-width:34ch;margin:18px auto 0;font-size:15px;line-height:1.45;color:var(--soluk)}
-.w img.gir{animation:gir .5s var(--ease)}
-@keyframes gir{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+.gok i{position:absolute;border-radius:50%;pointer-events:none}
+.p1{width:90vmax;height:90vmax;left:-38vmax;bottom:-58vmax;background:radial-gradient(closest-side,rgba(232,169,106,.24),rgba(232,169,106,0));animation:suz 26s ease-in-out infinite alternate}
+.p2{width:80vmax;height:80vmax;right:-44vmax;top:22vh;background:radial-gradient(closest-side,rgba(55,212,194,.1),rgba(55,212,194,0));animation:suz 32s ease-in-out infinite alternate-reverse}
+.gok .ay{top:calc(env(safe-area-inset-top) + 70px);right:max(26px,calc(50% - 480px));width:40px;height:40px;box-shadow:inset 10px -4px 0 0 #F7E6C4;filter:drop-shadow(0 0 14px rgba(247,230,196,.5));transform:rotate(-20deg)}
+@keyframes suz{to{transform:translate3d(8vmax,-6vmax,0) scale(1.08)}}
 
-/* home screen */
-.ev{--soluk:#EBD9F2;margin-top:clamp(90px,14vw,150px);padding:clamp(72px,10vw,120px) 0;background:linear-gradient(180deg,#2A1762 0%,#5E2A7C 45%,#A8466F 78%,#D9775F 100%)}
-.ev .tel{aspect-ratio:9/19}
-.ev .ekr{background-position:top}
-.wg{position:absolute;top:63.7cqw;width:41.3cqw;height:41.3cqw;padding:0;border:0;border-radius:5.7cqw;overflow:hidden;background:none;box-shadow:0 2cqw 5cqw rgba(0,0,0,.3);-webkit-tap-highlight-color:transparent;transition:transform .15s}
-.wg img,.wg svg{display:block;width:100%;height:100%;object-fit:cover}
-button.wg{cursor:pointer}
-button.wg:active{transform:scale(.97)}
-.wg-k{left:5.97cqw;top:16.4cqw;width:88.06cqw}
-.wg-z{left:5.97cqw}
-.wg-t{right:5.97cqw}
-.wg-k::after{content:"";position:absolute;left:19%;top:58%;width:15cqw;height:15cqw;margin:-7.5cqw;border-radius:50%;border:2px solid #fff;opacity:0;animation:dokun 2.2s infinite}
-.wg-k.oldu::after{display:none}
-@keyframes dokun{0%{transform:scale(.4);opacity:.95}80%,100%{transform:scale(1.25);opacity:0}}
-.ipucu{max-width:26ch;min-height:2.5em;margin:22px auto 0;text-align:center;font:400 23px/1.2 var(--serif)}
-.liste{margin-top:22px;font-weight:600}
+/* top */
+.ust{display:flex;justify-content:center;padding-top:calc(env(safe-area-inset-top) + 22px)}
+.marka{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:400 27px/1 var(--serif)}
+.marka img{width:30px;height:30px;border-radius:8px;box-shadow:0 0 0 2px var(--gece)}
+.marka img+img{margin-left:-12px}
+.kahraman{text-align:center;padding:34px 0 26px}
+h1{font:400 clamp(40px,11.4vw,92px)/.98 var(--serif);letter-spacing:-.018em}
+.al,.al-t,.al-l,.al-3{display:inline-block;padding:0 .06em .09em;-webkit-background-clip:text;background-clip:text;color:transparent}
+.al{background-image:linear-gradient(100deg,#FFE7BF 0%,#F3CD95 40%,#E8A96A 100%)}
+.al-t{background-image:linear-gradient(100deg,#D4FFF8 0%,#86F1E2 45%,#37D4C2 100%)}
+.al-l{background-image:linear-gradient(100deg,#F6ECFF 0%,#D9C3FF 45%,#A88BFF 100%)}
+.al-3{background-image:linear-gradient(100deg,#FFE7BF 0%,#F3CD95 30%,#9AF2E6 62%,#CDB8FF 100%)}
+.kahraman p{max-width:36ch;margin:14px auto 0;color:var(--lavanta);font-size:clamp(16px,4.3vw,19px)}
 
-.istek{margin-top:clamp(90px,14vw,150px)}
-.istek>h2{max-width:13em}
-.izgara{display:grid;gap:16px;margin-top:34px}
-.k{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:500px;padding:28px 24px 0;border-radius:32px;background:var(--z)}
-.k p{margin-top:12px;color:rgba(247,241,232,.84);max-width:33em}
-.k-g{position:relative;flex:1;min-height:270px;margin-top:26px}
-.k-g>.ek{position:absolute;left:50%;top:0;width:min(78%,300px);border-radius:36px 36px 0 0;transform:translateX(-50%);box-shadow:0 0 0 7px #07040E,0 0 0 8.5px rgba(255,255,255,.25),0 30px 70px rgba(0,0,0,.6)}
-.k1{--z:linear-gradient(170deg,#7A2F55,#3A1440)}
-.k2{--z:linear-gradient(170deg,#3D2C8F,#1C1250)}
-.k3{--z:linear-gradient(170deg,#1F4E63,#0E2138)}
-.k4{--z:linear-gradient(170deg,#8A5526,#3A1D22)}
-.yelpaze img{position:absolute;top:26px;left:50%;width:min(41%,158px);border-radius:20px;box-shadow:0 0 0 1.5px rgba(255,255,255,.3),0 24px 50px -10px rgba(0,0,0,.7)}
-.yelpaze img:nth-child(1){transform:translateX(-112%) rotate(-11deg) translateY(18px)}
-.yelpaze img:nth-child(2){transform:translateX(12%) rotate(11deg) translateY(18px)}
-.yelpaze img:nth-child(3){top:0;transform:translateX(-50%)}
-.ayrica{margin-top:34px;font:400 clamp(23px,6vw,31px)/1.28 var(--serif);max-width:27em}
-.istek .dugmeler{margin-top:26px}
+/* app cards */
+.uygulamalar{display:grid;gap:14px}
+.app{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;border-radius:30px;-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);box-shadow:inset 0 0 0 1px var(--k),0 40px 80px -40px rgba(4,2,16,.95)}
+.app::before{content:"";position:absolute;z-index:-1;width:340px;height:340px;right:-130px;top:-180px;border-radius:50%;background:radial-gradient(closest-side,var(--p),transparent)}
+.app--h{--k:rgba(240,200,150,.2);--p:rgba(232,169,106,.34);background:linear-gradient(160deg,rgba(52,30,102,.74),rgba(28,15,56,.74))}
+.app--t{--k:rgba(55,212,194,.22);--p:rgba(55,212,194,.26);background:linear-gradient(160deg,rgba(22,34,70,.8),rgba(10,15,31,.8))}
+.app--l{--k:rgba(201,178,255,.24);--p:rgba(168,139,255,.3);background:linear-gradient(160deg,rgba(40,28,92,.8),rgba(18,12,44,.8))}
+@media (max-width:859px){
+.kahraman{padding:18px 0 22px}
+.uygulamalar{max-width:440px}
+.app .meta{display:none}
+.app .app-govde{padding:14px 18px 16px}
+.app .app-dugme{padding-top:13px}
+.app-dugme .dugme.dugme{height:48px}
+}
+.app-govde{display:flex;flex:1;flex-direction:column;padding:16px 18px 18px}
+.app-ad{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;line-height:1.25}
+.app-ad img{flex:none;width:26px;height:26px;border-radius:7px}
+.app h2{margin-top:9px;font:400 clamp(28px,7.8vw,34px)/1.02 var(--serif);letter-spacing:-.01em;text-wrap:balance}
+.app-yazi{margin-top:7px;font-size:15.5px;line-height:1.42;color:rgba(245,240,232,.88)}
+.meta{margin-top:10px;font-size:13.5px;color:var(--lavanta);font-variant-numeric:tabular-nums}
+.meta b{color:var(--altin);font-weight:600}
+.app--t .meta{color:var(--teal-s)}
+.app--l .meta{color:var(--lila-s)}
+.app-dugme{display:grid;gap:10px;margin-top:auto;padding-top:16px}
+.app-dugme .dugme{height:50px;margin:0}
+.droid .s-a,.ios .s-g{display:none}
+/* the top of each card: a lock screen (or the app's own screens), sized to the card's width */
+.ks{position:relative;aspect-ratio:100/48;overflow:hidden;container-type:inline-size;background:center/cover;color:#fff;text-align:center;font-family:-apple-system,BlinkMacSystemFont,Inter,Roboto,sans-serif}
+.ks .gun{padding-top:4.4cqw;font-size:3.9cqw;font-weight:600;line-height:1}
+.ks .saat{margin-top:.8cqw;font-size:16cqw;font-weight:600;line-height:1;letter-spacing:-.02em}
+.ks-r{display:flex;justify-content:center;align-items:center;gap:3.4cqw;height:18cqw;margin-top:3cqw}
+.ks-r>*{flex:none;width:18.5cqw;filter:drop-shadow(0 1px 5px rgba(0,0,0,.35))}
+.ks-r img{height:18.5cqw}
+.ks-r .ad{font:italic 400 7.2cqw/1 var(--serif);white-space:nowrap}
+.ks-r .ar{font:400 10cqw/1.3 Ruqaa,"Geeza Pro",serif}
+.ks-r .v{width:42cqw;text-align:left;font-size:3.9cqw;line-height:1.3}
+.ks-r .v b{display:block;font-weight:700}
+.ks-r .v em{display:block;font:400 8.6cqw/1.1 var(--serif);white-space:nowrap}
+.ks-r .v em[lang=ar]{font:400 8cqw/1.35 "Geeza Pro","Noto Naskh Arabic",serif}
+.ks-r.gec>*{animation:yuksel .6s var(--ease) both}
+.ks-it{background:radial-gradient(90% 120% at 50% 0,#24508A,#0B1730 75%)}
+.ks-it img{position:absolute;left:50%;top:7cqw;width:33cqw;border-radius:4.4cqw 4.4cqw 0 0;box-shadow:0 0 0 .9cqw #05080F,0 0 0 1.2cqw rgba(255,255,255,.28),0 4cqw 9cqw rgba(0,0,0,.6)}
+.ks-it img:nth-child(1){transform:translateX(-142%) rotate(-6deg)}
+.ks-it img:nth-child(2){transform:translateX(42%) rotate(6deg)}
+.ks-it img:nth-child(3){top:4cqw;width:37cqw;transform:translateX(-50%)}
+.dugme{display:flex;align-items:center;justify-content:center;gap:10px;height:54px;margin-top:18px;border-radius:999px;font:600 16.5px/1 var(--sans);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .18s ease,filter .3s ease}
+.dugme svg{width:19px;height:19px;flex:none}
+.d-h{color:#2A1546;background:linear-gradient(180deg,#FFE0C2,#F1B080);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 40px -12px rgba(255,182,140,.8)}
+.d-t{color:#03201D;background:linear-gradient(180deg,#7DF3E3,#2EC3B2);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 14px 40px -12px rgba(55,212,194,.7)}
+.d-l{color:#1E1240;background:linear-gradient(180deg,#EFE6FF,#B49BFF);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 40px -12px rgba(168,139,255,.75)}
+.d-p{color:#FFE0C2;background:rgba(255,224,194,.06);box-shadow:inset 0 0 0 1.5px rgba(255,200,160,.45)}
+.d-y{--n:55,212,194;color:var(--teal-a);background:rgba(var(--n),.06);box-shadow:inset 0 0 0 1.5px rgba(var(--n),.4);cursor:default}
+.y-l{--n:180,155,255;color:var(--lila-a)}
+.d-y svg{display:none}
+.d-y::before{content:"";width:8px;height:8px;border-radius:50%;background:rgb(var(--n));animation:nabiz 2.2s infinite}
+@keyframes nabiz{0%{box-shadow:0 0 0 0 rgba(var(--n),.6)}70%,100%{box-shadow:0 0 0 9px rgba(var(--n),0)}}
+a.dugme[href]:active{transform:scale(.975)}
+@media (hover:hover){a.dugme[href]:hover{transform:translateY(-2px);filter:brightness(1.05)}}
+.not{margin-top:10px;text-align:center;font-size:13px;color:var(--lavanta)}
 
-/* bridge */
-.gecis{padding:clamp(100px,15vw,170px) 0 clamp(80px,11vw,130px)}
-.gecis .ilk{margin-top:18px}
-.kapilar{display:grid;gap:16px;margin-top:34px}
-.kapi{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;min-height:400px;padding:24px;border-radius:32px;text-decoration:none;text-shadow:0 1px 14px rgba(0,0,0,.5)}
-.kapi>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-.kapi::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 20%,rgba(5,8,20,.86) 88%)}
-.kapi p{margin-top:10px;font-size:16.5px;color:rgba(255,255,255,.9)}
-.mini{position:absolute;left:50%;top:44px;width:max-content;max-width:78%;padding:14px 26px 16px;border-radius:24px;background:rgba(226,237,255,.95);color:#0C1F45;text-align:center;text-shadow:none;box-shadow:0 22px 44px -10px rgba(0,0,0,.6);transform:translateX(-50%) rotate(-3deg)}
-.mini b{display:block;font:400 34px/1.1 var(--serif)}
-.mini em{display:block;margin-top:4px;font:600 16px/1.2 var(--sans)}
-.mini-s{background:#F6E7C8;color:#2B1804;transform:translateX(-50%) rotate(3deg)}
-.mini-s b{font-size:25px}
-.kapi span{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:16px}
-.kapi span img{width:34px;height:34px;border-radius:9px}
-.kapi svg{width:20px;height:20px;margin-left:auto}
-@media (hover:hover){.kapi:hover>img{transform:scale(1.04)}}
-
-/* LingoVe */
-.lv{--d-y:#0C1F45;--d-z:linear-gradient(180deg,#fff,#CFE0FF);--d-k:#DCE8FF;--soluk:#C3D3F2;position:relative;isolation:isolate;padding:clamp(76px,11vw,130px) 0 70px;background:#0A1512}
-.manzara{position:absolute;inset:0 0 auto;z-index:-2;height:min(100%,1150px);width:100%;object-fit:cover;object-position:50% 40%;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
-.lv::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(8,18,46,.15),rgba(8,18,46,.62) 420px,rgba(8,18,46,.5) 900px,transparent 1300px)}
-.iki{display:grid;gap:48px}
-.app-ad{display:flex;align-items:center;gap:12px;margin-bottom:20px;font-size:17px;font-weight:600}
-.app-ad img{width:48px;height:48px;border-radius:12px}
-.iki .ilk{margin-top:18px}
-.iki .dugmeler{margin-top:26px}
-.diller{display:flex;justify-content:center;gap:4px;width:fit-content;margin:0 auto;padding:5px;border-radius:999px;background:rgba(6,16,40,.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
-.diller button,.alt-d button{min-height:44px;padding:0 17px;border:0;border-radius:999px;background:none;font:600 15.5px/1 var(--sans);cursor:pointer;-webkit-tap-highlight-color:transparent}
-.diller [aria-pressed=true]{background:#fff;color:#0C1F45}
-.dil-not{min-height:3.1em;margin:14px auto 18px;max-width:30ch;text-align:center;font-size:15.5px;line-height:1.5}
-.lv .tel{width:min(68vw,264px)}
-.w-kel{align-content:center;font-size:4.6cqw}
-.w-kel b{font:400 7.4cqw/1.1 var(--serif)}
-.w-kel b[lang=ar]{font:400 7cqw/1.3 "Geeza Pro","Noto Naskh Arabic",serif}
-.kart{position:absolute;left:-26px;right:-26px;top:51%;min-height:158px;display:grid;align-content:center;padding:18px 20px;border-radius:30px;background:rgba(226,237,255,.94);color:#0C1F45;text-align:center;box-shadow:0 30px 60px -16px rgba(0,0,0,.65);cursor:pointer;border:0;width:auto}
-.kart b{font:400 42px/1.1 var(--serif)}
-.kart b[lang=ar]{font:400 44px/1.45 "Geeza Pro","Noto Naskh Arabic",serif}
-.kart i{font:400 14.5px/1.3 var(--sans);color:#4A5F8E}
-.kart em{margin-top:8px;font:600 19px/1.2 var(--sans)}
-.kart.yeni>*{animation:gel .5s var(--ease) both}
-.alt-d{display:flex;justify-content:center;gap:8px;margin-top:22px}
-.alt-d button{background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.24)}
-@keyframes gel{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-
-/* galleries */
-.serit{display:flex;gap:12px;margin-top:64px;padding:0 max(18px,calc((100% - 1120px)/2)) 20px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+/* sections */
+.bolum{margin-top:clamp(84px,14vw,150px)}
+.ust-not{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--altin)}
+.bas{margin-top:12px;font:400 clamp(40px,9.4vw,70px)/1 var(--serif);letter-spacing:-.015em}
+.acik{max-width:46ch;margin-top:14px;font-size:16.5px;color:var(--lavanta)}
+.serit{display:flex;gap:12px;margin-top:28px;padding:6px max(16px,calc((100% - var(--kap))/2)) 30px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(16px,calc((100% - var(--kap))/2));scrollbar-width:none;overscroll-behavior-x:contain}
 .serit::-webkit-scrollbar{display:none}
-.serit img{flex:0 0 clamp(190px,54vw,250px);height:auto;aspect-ratio:600/1304;border-radius:24px;scroll-snap-align:center}
+.serit figure{flex:0 0 clamp(200px,60vw,276px);scroll-snap-align:center}
+.serit img{width:100%;height:auto;aspect-ratio:600/1304;border-radius:26px;background:#1C0F38;box-shadow:0 30px 60px -28px rgba(0,0,0,.85)}
+.serit-alt{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.serit-alt .dugme{flex:1 1 240px;max-width:360px;margin:0}
+.ok{display:none;flex:none;width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:var(--krem);cursor:pointer}
+.ok svg{width:18px;height:18px}
+
+.gecis{text-align:center}
+.gecis .acik{margin-inline:auto}
+.gecis+.bolum{margin-top:48px}
 
 /* İslam Tarihi */
-.it{--d-y:#2B1804;--d-z:linear-gradient(180deg,#FFDF9B,#EDB04A);--d-k:#FFE3AE;--soluk:#C9D3D6;position:relative;isolation:isolate;background:#0B1A20;padding-bottom:70px}
-.fener{width:100%;height:min(130vw,700px);object-fit:cover;object-position:50% 8%;-webkit-mask-image:linear-gradient(#000 66%,transparent);mask-image:linear-gradient(#000 66%,transparent)}
-.it .iki{margin-top:-44px}
-.it .ilk+.ilk{margin-top:14px}
-.test{padding:24px 20px;border-radius:30px;background:#F6E7C8;color:#2B1804}
-.test-ust{display:flex;justify-content:space-between;font-size:15px;color:#7A5A2A}
-.soru{margin-top:12px;font:400 clamp(27px,7vw,33px)/1.1 var(--serif)}
+.tarih-ic,.lv-ic{position:relative;isolation:isolate;overflow:hidden;padding:30px 20px 20px;border-radius:34px;background:linear-gradient(180deg,rgba(20,30,64,.84),rgba(8,12,26,.92));box-shadow:inset 0 0 0 1px rgba(55,212,194,.18),0 50px 100px -50px rgba(0,0,0,.95)}
+.tarih-ic::before,.lv-ic::before{content:"";position:absolute;z-index:-1;top:-260px;right:-200px;width:560px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(55,212,194,.17),transparent)}
+.tarih-ic .ust-not{color:var(--teal)}
+.tarih-ic .acik{color:var(--teal-s)}
+.yollar{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:22px;padding:0;list-style:none}
+.yollar li{padding:12px 14px;border-radius:18px;background:rgba(55,212,194,.05);box-shadow:inset 0 0 0 1px rgba(55,212,194,.13)}
+.yol-h{max-width:720px}
+.yol-h li{background:rgba(240,200,150,.06);box-shadow:inset 0 0 0 1px rgba(240,200,150,.2)}
+.yol-h span{color:var(--lavanta)}
+.yollar b{display:block;font-size:15px;font-weight:600}
+.yollar span{font-size:12.5px;color:var(--teal-s);font-variant-numeric:tabular-nums}
+.kartlar{margin-top:14px;font-size:14.5px;color:var(--teal-s)}
+.kartlar b{color:var(--krem);font-weight:600}
+.test{margin-top:24px;padding:20px;border-radius:26px;background:rgba(3,8,20,.55);box-shadow:inset 0 0 0 1px rgba(160,170,205,.16)}
+.test-ust{display:flex;justify-content:space-between;font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.test-ust span+span{color:var(--teal-s);letter-spacing:.04em}
+.adim{display:flex;gap:5px;margin-top:12px}
+.adim i{flex:1;height:4px;border-radius:4px;background:rgba(160,170,205,.18);transition:background .4s}
+.adim i.dolu{background:var(--teal)}
+.test-ic{animation:yuksel .5s var(--ease) both}
+.soru{margin-top:18px;font:400 clamp(25px,6.6vw,31px)/1.15 var(--serif)}
+.ders{margin-top:8px;font-size:12.5px;color:var(--teal-s)}
 .secenekler{display:grid;gap:8px;margin-top:18px}
-.secenek{min-height:52px;padding:10px 18px;border:0;border-radius:16px;background:#FFF8E8;box-shadow:inset 0 0 0 1px #DDC08A;text-align:left;font-size:16.5px;line-height:1.3;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.secenek:disabled{color:#8A7350}
-.secenek.dogru{background:#1E6B54;color:#fff;box-shadow:none;font-weight:600}
-.secenek.yanlis{background:#A33A2A;color:#fff;box-shadow:none}
-.sonuc{margin-top:16px;font-size:16px;line-height:1.5}
-.ileri{min-height:48px;margin-top:16px;padding:0 24px;border:0;border-radius:999px;background:#2B1804;color:#FFE9C2;font-weight:600;font-size:16px;cursor:pointer}
+.secenek{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:0;border-radius:16px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(160,170,205,.2);color:var(--krem);font:400 15.5px/1.3 var(--sans);text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .25s,box-shadow .25s,opacity .25s,transform .15s}
+.secenek:active{transform:scale(.985)}
+.secenek b{flex:0 0 28px;height:28px;display:grid;place-items:center;border-radius:50%;font-size:12.5px;font-weight:600;background:rgba(160,170,205,.14);transition:background .25s,color .25s}
+.secenek.dogru{background:rgba(55,212,194,.14);box-shadow:inset 0 0 0 1.5px var(--teal)}
+.secenek.dogru b{background:var(--teal);color:#03201D}
+.secenek.yanlis{background:rgba(255,120,110,.1);box-shadow:inset 0 0 0 1.5px #FF8E84}
+.secenek.yanlis b{background:#FF8E84;color:#2A0805}
+.secenek:disabled{cursor:default;transform:none}
+.secenek:disabled:not(.dogru):not(.yanlis){opacity:.5}
+.sonuc{margin-top:14px;font-size:14.5px;color:var(--teal-s);animation:yuksel .45s var(--ease) both}
+.sonuc strong{color:var(--krem);font-weight:600}
+.ileri{margin-top:14px;height:46px;padding:0 20px;border:0;border-radius:999px;background:rgba(55,212,194,.1);box-shadow:inset 0 0 0 1px rgba(55,212,194,.45);color:var(--teal-a);font:600 15px/1 var(--sans);cursor:pointer}
+.skor{margin-top:16px;font:400 76px/1 var(--serif);color:var(--teal-a)}
+.yeniden{display:block;margin:12px auto 0;padding:8px;border:0;background:none;color:var(--teal-s);font:400 14px/1 var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 
-/* closing */
-.son{padding:clamp(80px,12vw,140px) 0 30px}
-.satirlar{margin-top:30px}
-.satir{display:grid;grid-template-columns:60px 1fr;gap:4px 16px;align-items:center;padding:24px 0;border-top:1px solid rgba(255,255,255,.16)}
-.satir>img{width:60px;height:60px;border-radius:15px}
-.satir p{font-size:16px;color:var(--soluk)}
-.satir h3{font-size:27px}
-.satir .dugmeler{grid-column:1/-1;margin-top:14px}
-.satir .dugme{min-height:50px;font-size:16px;padding:0 22px}
-.alt{padding:26px 0 calc(34px + env(safe-area-inset-bottom));font-size:14.5px;color:var(--soluk)}
-.alt nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-bottom:12px}
-.alt nav a{padding:10px 0;text-decoration:none}
+/* LingoVe */
+.lv-ic{padding-bottom:26px;background:linear-gradient(180deg,rgba(40,27,88,.84),rgba(14,9,32,.92));box-shadow:inset 0 0 0 1px rgba(180,155,255,.2),0 50px 100px -50px rgba(0,0,0,.95)}
+.lv-ic::before{background:radial-gradient(closest-side,rgba(168,139,255,.2),transparent)}
+.lv-ic .ust-not{color:var(--lila)}
+.lv-ic .acik,.lv-ic .yollar span{color:var(--lila-s)}
+.lv-ic .yollar li{background:rgba(168,139,255,.06);box-shadow:inset 0 0 0 1px rgba(180,155,255,.16)}
+.kelime{display:grid;justify-items:center;gap:12px;margin-top:28px}
+.tel{position:relative;width:min(100%,292px);aspect-ratio:9/18.5;border-radius:46px;background:#0B0718;box-shadow:inset 0 0 0 1.5px rgba(201,178,255,.28),0 40px 80px -30px rgba(0,0,0,.9),0 0 70px -14px rgba(168,139,255,.35)}
+.tel-ekran{position:absolute;inset:9px;display:flex;flex-direction:column;padding:20px 16px 16px;border-radius:37px;overflow:hidden;background:#1A1238 center/cover no-repeat;animation:kay .55s var(--ease) both}
+@keyframes kay{from{opacity:0;transform:translateY(26px) scale(.98)}to{opacity:1;transform:none}}
+.tel-ust{display:flex;justify-content:space-between;align-items:center;font:600 11.5px/1 var(--sans);letter-spacing:.06em;color:rgba(255,255,255,.78)}
+.sev{padding:6px 10px;border-radius:99px;background:rgba(255,255,255,.15);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.tel-orta{margin:auto 0;text-align:center;text-shadow:0 2px 16px rgba(0,0,0,.6)}
+.terim{font:400 50px/1 var(--serif);color:#fff}
+.tel [lang=ar]{direction:rtl;font-family:"Geeza Pro","Noto Naskh Arabic",serif}
+.terim[lang=ar]{line-height:1.4}
+.ornek[lang=ar]{font-size:17px}
+.okunus{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;font-size:13.5px;color:rgba(255,255,255,.82)}
+.ses{width:32px;height:32px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;cursor:pointer}
+.ses svg{width:16px;height:16px}
+.anlam{margin-top:12px;font:italic 400 27px/1.1 var(--serif);color:#F3CD95}
+.ornek{margin-top:18px;font-size:13.5px;line-height:1.45;color:#fff}
+.ceviri{margin-top:6px;font-size:12.5px;line-height:1.45;color:rgba(255,255,255,.74)}
+.tel-alt{display:flex;gap:8px}
+.kaydet,.bildim{height:46px;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s}
+.kaydet:active,.bildim:active{transform:scale(.95)}
+.kaydet{flex:none;width:46px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff}
+.kaydet svg,.bildim svg{width:19px;height:19px}
+.kaydet[aria-pressed="true"] svg{fill:#FF9DBB;stroke:#FF9DBB}
+.bildim{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;background:rgba(255,255,255,.92);color:#1E1240;font:600 15px/1 var(--sans)}
+.tel-son{justify-content:center;text-align:center}
+.tel-son .buyuk{font:400 60px/1 var(--serif);color:var(--lila-a)}
+.tel-son .son-yazi{margin-top:12px;font:400 25px/1.15 var(--serif)}
+.tel-son .dugme{height:50px;margin-top:22px;font-size:15.5px}
+.tel-son .yeniden{color:rgba(255,255,255,.75)}
+.kelime-not{font-size:13px;color:var(--lila-s)}
 
-@media (max-width:480px){.kahraman .dugme,.iki .dugme,.satir .dugme{flex:1 1 100%}}
-@media (min-width:760px){
-.izgara,.kapilar{grid-template-columns:1fr 1fr}
-.k{min-height:600px;padding:36px 34px 0}
-.kapi{min-height:470px;padding:32px}
-.satir{grid-template-columns:60px 1fr auto}.satir .dugmeler{grid-column:auto;margin:0}
+/* footer */
+.alt{display:grid;justify-items:center;gap:16px;margin-top:clamp(72px,12vw,120px);padding:28px 0 calc(36px + env(safe-area-inset-bottom));border-top:1px solid rgba(255,255,255,.08);text-align:center}
+.alt nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:14px}
+.alt nav a{color:var(--lavanta);text-decoration:none}
+.alt nav a:hover{color:var(--krem)}
+.alt small{font-size:12.5px;color:rgba(182,166,220,.6)}
+
+/* motion */
+@keyframes yuksel{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.giris{animation:yuksel 1s var(--ease) both}
+.g2{animation-delay:.08s}.g3{animation-delay:.16s}.g4{animation-delay:.28s}.g5{animation-delay:.4s}.g6{animation-delay:.52s}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js .rv.gor{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--altin);outline-offset:3px}
+
+@media (min-width:420px){.yollar{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:860px){
+.kahraman{padding:60px 0 44px}
+.uygulamalar{grid-template-columns:repeat(3,1fr);gap:18px}
+.app-govde{padding:22px 24px 24px}
+.app h2{font-size:35px}
+.app-yazi{font-size:16.5px}
+.serit figure{scroll-snap-align:start}
+.tarih-ic{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:54px}
+.test{margin-top:0;padding:26px}
+.lv-ic{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:54px}
+.kelime{margin-top:0}
 }
-@media (min-width:900px){
-.kahraman{grid-template-columns:1.15fr .85fr;align-items:center;padding-top:50px}
-.iki{grid-template-columns:1.1fr .9fr;align-items:center}
-.it{padding-top:120px}
-.fener{position:absolute;z-index:-1;right:0;top:0;width:46%;height:min(100%,900px);object-position:50% 12%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%),linear-gradient(#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 45%),linear-gradient(#000 70%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
-.it .iki{margin-top:0;align-items:end}
-.test{padding:32px;margin-top:460px}
-}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (min-width:860px) and (hover:hover){.ok{display:grid;place-items:center}.ok:hover{background:rgba(255,255,255,.12)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="elma" viewBox="0 0 24 24"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol>
-  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M7 4.5v15l12-7.5z"/></symbol>
-  <symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0 6-6m-6 6-6-6"/></symbol>
-</svg>
+<div class="gok" aria-hidden="true"><canvas></canvas><i class="p1"></i><i class="p2"></i><i class="ay"></i></div>
 
-<div style="position:relative;isolation:isolate">
-<div class="gok" aria-hidden="true"><canvas></canvas></div>
-
-<header class="ust kap">
-  <a class="marka" href="/"><img src="/a/huccet-ikon.webp" width="36" height="36" alt="">Hüccet</a>
-  <nav aria-label="Diğer uygulamalar"><a href="#lingove">LingoVe</a><a href="#islam-tarihi">İslam Tarihi</a></nav>
+<header class="ust kap giris">
+  <a class="marka" href="/" aria-label="Hüccet ve LingoVe uygulamaları"><img src="/a/huccet-ikon.webp" width="30" height="30" alt=""><img src="/a/tarih-ikon.webp" width="30" height="30" alt=""><img src="/a/lingove-ikon.webp" width="30" height="30" alt=""></a>
 </header>
 
 <main>
-<section class="kahraman kap" id="huccet">
-  <div>
-    <h1>İsmin, ayetin, vaktin. Hepsi kilit ekranında.</h1>
-    <p class="ilk">Hüccet, günde onlarca kez baktığın ekranı sana ait kılar. İsminin Arapçasını yaz, süsünü seç, duvar kâğıdını beğen. İstersen günün ayeti ve namaz vakti de orada, uygulamayı açmana bile gerek yok.</p>
-    <div class="dugmeler">
-      <a class="dugme s-a" href="https://apps.apple.com/app/id6792460518"><svg><use href="#elma"/></svg>App Store’dan indir</a>
-      <a class="dugme s-g" href="https://play.google.com/store/apps/details?id=com.huccet.app"><svg><use href="#play"/></svg>Google Play’den indir</a>
-    </div>
-    <p class="puan" data-puan>★ <b>4,4</b> · App Store’da <span>211</span> değerlendirme</p>
-  </div>
-  <div class="dene">
-    <label for="isim">İsmini yaz, kilit ekranında gör</label>
-    <input id="isim" type="text" maxlength="14" placeholder="Zeynep" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done">
-    <div class="tel"><div class="ekr" style="background-image:url(/a/h/dusk.webp)">
-      <p class="gun">Cum 1 <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg> Akşam 17:48</p>
-      <p class="saat">17:20</p>
-      <div class="sira">
-        <div class="w w-ayet"><b>İnşirâh 94:1</b>Biz senin göğsünü açıp genişletmedik mi?</div>
-        <div class="w" data-sus><img src="/a/h/kedi.svg" width="60" height="60" alt=""></div>
-        <div class="w" data-sus><img src="/a/h/kugu.svg" width="60" height="60" alt=""></div>
+  <section class="kahraman kap">
+    <h1 class="giris g2">Sana değer katacak<br><em class="al-3">üç uygulama</em></h1>
+    <p class="giris g3">Biri inancına, biri tarih bilgine, biri yabancı diline. İhtiyacına göre seç.</p>
+  </section>
+
+  <section class="uygulamalar kap" aria-label="Uygulamalar">
+    <article class="app app--h giris g4">
+      <div class="ks" data-ks="h" style="background-image:url(/a/h/gece.webp);background-position:50% 12%" aria-hidden="true"><p class="gun">Cuma 1 Ocak</p><p class="saat">17:50</p><div class="ks-r"><span class="ad">Zeynep</span><span class="ar" lang="ar">زينب</span><img src="/a/h/kugu.svg" width="64" height="64" alt=""><img src="/a/h/kedi.svg" width="64" height="64" alt=""></div></div>
+      <div class="app-govde">
+          <p class="app-ad"><img src="/a/huccet-ikon.webp" width="32" height="32" alt="">Hüccet</p>
+          <h2>İhtiyacın olan her şey burada</h2>
+          <p class="app-yazi">Mucizeler, matematiksel sistem, peygamberlik delilleri ve sana özel bir kilit ekranı.</p>
+          <p class="meta" data-puan>★ <b>4,4</b> · <span>211</span> değerlendirme</p>
+      <div class="app-dugme">
+        <a class="dugme d-h s-a" href="https://apps.apple.com/app/id6792460518"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
+        <a class="dugme d-p s-g" href="https://play.google.com/store/apps/details?id=com.huccet.app"><svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Google Play’den indir</a>
       </div>
-      <p class="hat" aria-live="polite"><b lang="ar" dir="rtl">زينب</b><span>ZEYNEP</span></p>
+      </div>
+    </article>
+
+    <article class="app app--t giris g5">
+      <div class="ks ks-it" aria-hidden="true"><img src="/a/h/it-yol.webp" width="420" height="683" alt=""><img src="/a/h/it-soru.webp" width="420" height="683" alt=""><img src="/a/h/it-hikaye.webp" width="420" height="683" alt=""></div>
+      <div class="app-govde">
+          <p class="app-ad"><img src="/a/tarih-ikon.webp" width="32" height="32" alt="">Hüccet: İslam Tarihi</p>
+          <h2>Tarihi hikâye gibi oku</h2>
+          <p class="app-yazi">Hira’daki ilk vahiyden büyük savaşlara sahne sahne ilerle, dinler tarihini keşfet.</p>
+          <p class="meta">224 ders · 1.340 soru</p>
+      <div class="app-dugme">
+        <a class="dugme d-t s-a" href="https://apps.apple.com/app/id6835828332"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
+        <span class="dugme d-y s-g">Google Play’de çok yakında</span>
+      </div>
+      </div>
+    </article>
+
+    <article class="app app--l giris g6">
+      <div class="ks" data-ks="l" style="background-image:url(/a/h/mavi.webp);background-position:50% 20%" aria-hidden="true"><p class="gun">Cuma 1 Ocak</p><p class="saat">09:41</p><div class="ks-r"><span class="v"><em lang="en">sunrise</em>gün doğumu</span><img src="/a/h/kugu.svg" width="64" height="64" alt=""><img src="/a/h/kedi-uyku.svg" width="64" height="64" alt=""></div></div>
+      <div class="app-govde">
+          <p class="app-ad"><img src="/a/lingove-ikon.webp" width="32" height="32" alt="">LingoVe</p>
+          <h2>Baka baka dil öğren</h2>
+          <p class="app-yazi">Kilit ekranında kelimeler değişir, sen baktıkça öğrenirsin. İngilizce, Almanca, Arapça.</p>
+          <p class="meta">3 dil · 17.000+ kelime</p>
+      <div class="app-dugme">
+        <a class="dugme d-l s-a" href="https://apps.apple.com/app/id6819282813"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
+        <span class="dugme d-y y-l s-g">Google Play’de çok yakında</span>
+      </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="bolum" id="huccet" aria-labelledby="h-huccet">
+    <div class="kap rv">
+      <p class="ust-not">Hüccet</p>
+      <h2 class="bas" id="h-huccet">Delilleri oku, <em class="al">ekranını süsle</em></h2>
+      <p class="acik">Bir kelime Kur’an’da kaç kez geçiyor? Ara, ayetleri aç, kendin say. Namaz vakti, ezan ve dualar da içinde; kilit ekranına ismini, süsünü, her saat değişen ayeti koy.</p>
+      <ul class="yollar yol-h">
+        <li><b>Matematiksel sistem</b><span>Âdem 25, İsa 25</span></li>
+        <li><b>Bilimsel mucizeler</b><span>Genişleyen evren</span></li>
+        <li><b>Gaybî mucizeler</b><span>Rumların galibiyeti</span></li>
+        <li><b>Tarihsel mucizeler</b><span>Firavun ve Melik ayrımı</span></li>
+        <li><b>Peygamberlik delilleri</b><span>Makale makale</span></li>
+        <li><b>Kilit ekranı</b><span>Ayet, isim, süs</span></li>
+      </ul>
+    </div>
+    <div class="serit rv" tabindex="0" aria-label="Hüccet görselleri">
+      <figure><img src="/a/ss/01-kilit.webp" width="600" height="1304" alt="Hüccet: kilit ekranı"></figure>
+      <figure><img src="/a/ss/09-akademik.webp" width="600" height="1304" loading="lazy" alt="Hüccet: Akademik"></figure>
+      <figure><img src="/a/ss/02-ana.webp" width="600" height="1304" loading="lazy" alt="Hüccet: ana ekran"></figure>
+      <figure><img src="/a/ss/03-kedi.webp" width="600" height="1304" loading="lazy" alt="Hüccet: kedi"></figure>
+      <figure><img src="/a/ss/04-isim.webp" width="600" height="1304" loading="lazy" alt="Hüccet: Arapça isim"></figure>
+      <figure><img src="/a/ss/05-ramazan.webp" width="600" height="1304" loading="lazy" alt="Hüccet: Ramazan"></figure>
+      <figure><img src="/a/ss/06-studyo.webp" width="600" height="1304" loading="lazy" alt="Hüccet: Stüdyo"></figure>
+      <figure><img src="/a/ss/07-kuran.webp" width="600" height="1304" loading="lazy" alt="Hüccet: Kur’an"></figure>
+      <figure><img src="/a/ss/08-namaz.webp" width="600" height="1304" loading="lazy" alt="Hüccet: namaz vakti"></figure>
+      <figure><img src="/a/ss/10-bilgi.webp" width="600" height="1304" loading="lazy" alt="Hüccet: bilgi"></figure>
+    </div>
+    <div class="kap serit-alt">
+      <a class="dugme d-h s-a" href="https://apps.apple.com/app/id6792460518"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
+      <a class="dugme d-p s-g" href="https://play.google.com/store/apps/details?id=com.huccet.app"><svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Google Play’den indir</a>
+      <button class="ok" type="button" data-ok="-1" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="ok" type="button" data-ok="1" aria-label="İleri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <section class="bolum kap gecis rv">
+    <h2 class="bas">Kendini geliştirmek istersen,<br><em class="al-3">bunlar da var</em></h2>
+    <p class="acik">Biri tarihi, biri yeni bir dili sevdirmek için. İkisi de Hüccet’le aynı elden çıktı.</p>
+  </section>
+
+  <section class="bolum" id="islam-tarihi" aria-labelledby="h-tarih">
+    <div class="kap"><div class="tarih-ic rv">
+      <div>
+        <p class="ust-not">Hüccet: İslam Tarihi</p>
+        <h2 class="bas" id="h-tarih">Tarih, <em class="al-t">hikâye hikâye</em></h2>
+        <p class="acik">Fil ordusundan büyük savaşlara, her ders kısa bir hikâye. Dinler tarihini merak ediyorsan Mısır’dan Babil’e, Hindistan’dan Çin’e bilgi kartları da burada.</p>
+        <ul class="yollar">
+          <li><b>Siyer</b><span>26 ders</span></li>
+          <li><b>Peygamberler</b><span>26 ders</span></li>
+          <li><b>Sahabe</b><span>34 ders</span></li>
+          <li><b>Kıssalar</b><span>32 ders</span></li>
+          <li><b>Savaşlar</b><span>90 ders</span></li>
+          <li><b>Tarih</b><span>16 ders</span></li>
+        </ul>
+        <p class="kartlar">Bir de sekiz ilimden <b>1.257 bilgi kartı</b>; neredeyse her birinin altında kaynağı yazıyor.</p>
+      </div>
+      <div class="test" aria-live="polite">
+        <div class="test-ust"><span>Kendini dene</span><span data-sayac></span></div>
+        <div class="adim"><i></i><i></i><i></i></div>
+        <div class="test-ic"></div>
+      </div>
     </div></div>
-    <p class="sus-ad">Şimdi de süsünü seç</p>
-    <div class="susler" role="group" aria-label="Süsler"></div>
-    <small>Bunlar yalnızca birkaçı. Uygulamada hat sanatı, Esmaül Hüsna, vakit kedisi ve yüzlerce duvar kâğıdı var.</small>
-  </div>
-</section>
-
-<section class="ev" id="ana-ekran">
-  <div class="iki kap">
-    <div>
-      <h2>Ana ekranında seni bekleyen bir kedi olsun</h2>
-      <p class="ilk">Pencerede oturur, vaktini bekler. Namazını kıldığında dokunursun; yıldızın yanar, o da kıvrılıp yatar.</p>
-      <p class="ilk">Yanında zikirmatiğin, sınavına ya da düğününe kalan günler, altında günün ayeti. Hepsi ana ekranında, tek dokunuş uzağında.</p>
-      <p class="liste">Namaz vakitleri, iftar sayacı, hatim takibi, günün hadisi ve daha birçok widget seni bekliyor.</p>
+    <div class="serit rv" tabindex="0" aria-label="İslam Tarihi görselleri">
+      <figure><img src="/a/tarih/01.webp" width="600" height="1304" alt="Hüccet: İslam Tarihi: kapak"></figure>
+      <figure><img src="/a/tarih/02.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: yolculuk"></figure>
+      <figure><img src="/a/tarih/03.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: hikâye"></figure>
+      <figure><img src="/a/tarih/04.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: soru"></figure>
+      <figure><img src="/a/tarih/05.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: bilgi kartları"></figure>
+      <figure><img src="/a/tarih/06.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: okuma"></figure>
+      <figure><img src="/a/tarih/07.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: her gün"></figure>
+      <figure><img src="/a/tarih/08.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: seri"></figure>
+      <figure><img src="/a/tarih/09.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: widget"></figure>
     </div>
-    <div>
-      <div class="tel"><div class="ekr" style="background-image:url(/a/h/ana.webp)">
-        <button class="wg wg-k" type="button" aria-label="Penceredeki kediye dokun"><img src="/a/h/pencere-bekliyor.svg" width="364" height="170" alt=""></button>
-        <button class="wg wg-z" type="button" aria-label="Zikir çek"></button>
-        <div class="wg wg-t"><img src="/a/h/takvim.svg" width="170" height="170" loading="lazy" alt="Kedinin Takvimi: sınava 12 gün kaldı"></div>
-      </div></div>
-      <p class="ipucu" aria-live="polite">Hadi dene: pencereye dokun, zikrini çek.</p>
+    <div class="kap serit-alt">
+      <a class="dugme d-t s-a" href="https://apps.apple.com/app/id6835828332"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
+      <span class="dugme d-y s-g">Google Play’de çok yakında</span>
+      <button class="ok" type="button" data-ok="-1" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="ok" type="button" data-ok="1" aria-label="İleri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="istek kap">
-  <h2>Bunlardan biri seni anlatıyorsa, Hüccet sana göre</h2>
-  <div class="izgara">
-    <article class="k k1">
-      <h3>Telefonum güzel görünsün</h3>
-      <p>Yüzlerce duvar kâğıdından birini seç ya da Stüdyo’da kendininkini yap: ismini yaz, yazılışını dilediğin gibi düzelt, kendi ebrunu tara.</p>
-      <div class="k-g yelpaze"><img src="/a/h/ebru.webp" width="380" height="826" loading="lazy" alt="Stüdyo’da yapılmış ebru"><img src="/a/h/duvar-204.webp" width="380" height="824" loading="lazy" alt="Hilalli cami duvar kâğıdı"><img src="/a/h/duvar-36.webp" width="380" height="824" loading="lazy" alt="Çinili duvar üstünde kedi duvar kâğıdı"></div>
-    </article>
-    <article class="k k2">
-      <h3>Namazımı kaçırmak istemiyorum</h3>
-      <p>Bulunduğun yerin vakitleri, ezan bildirimi ve kıble pusulası. Sıradaki vakte ne kadar kaldığı kilit ekranında; kıldığını işaretle, kazanı da burada tut.</p>
-      <div class="k-g"><img class="ek" src="/a/h/namaz.webp" width="640" height="1387" loading="lazy" alt="Hüccet’te vakte kalan süre ve kıble pusulası"></div>
-    </article>
-    <article class="k k3">
-      <h3>Kur’an’ı anlayarak okumak istiyorum</h3>
-      <p>Ayetin Arapçası üstte, Türkçesi hemen altında. Gözün yorulursa dinle: ister tanınmış hafızlardan Arapça, ister Türkçe meal.</p>
-      <div class="k-g"><img class="ek" src="/a/h/kuran.webp" width="640" height="1391" loading="lazy" alt="Hüccet’te Yâsîn suresi, Arapçası ve meali"></div>
-    </article>
-    <article class="k k4">
-      <h3>Delilini kendi gözümle görmek istiyorum</h3>
-      <p>Hüccet zaten “delil” demek. “Âdem” ile “İsa” Kur’an’da kaçar kez geçiyor? Kelimeyi ara, ayetleri tek tek aç, kendin say. Yüzlerce makale de yanında.</p>
-      <div class="k-g"><img class="ek" src="/a/h/denge.webp" width="640" height="1391" loading="lazy" alt="Kelime Dengesi: Âdem 25, İsa 25"></div>
-    </article>
-  </div>
-  <p class="ayrica">Zikirmatik, dualar, hadisler, Ramazan ve kandil geri sayımı da içinde.</p>
-  <div class="dugmeler">
-    <a class="dugme s-a" href="https://apps.apple.com/app/id6792460518"><svg><use href="#elma"/></svg>Hüccet’i indir</a>
-    <a class="dugme s-g" href="https://play.google.com/store/apps/details?id=com.huccet.app"><svg><use href="#play"/></svg>Google Play’den indir</a>
-  </div>
-</section>
-
-<section class="gecis kap">
-  <h2>Kendini geliştirmek istersen, iki uygulamamız daha var</h2>
-  <p class="ilk">İkisi de Hüccet’le aynı elden çıktı. Biri kilit ekranını dil defterine çeviriyor, öbürü tarihi hikâye gibi anlatıyor.</p>
-  <div class="kapilar">
-    <a class="kapi" href="#lingove"><img src="/a/h/lv-en.webp" width="600" height="1299" loading="lazy" alt=""><div class="mini"><b lang="en">sunrise</b><em>gün doğumu</em></div><h3>Kilit ekranına kelime ekleyip dil öğrenmek ister misin?</h3><p>İngilizce, Almanca ya da Arapça. Saate bakarken bir kelime öğren.</p><span><img src="/a/lingove-ikon.webp" width="34" height="34" alt="">LingoVe<svg aria-hidden="true"><use href="#ok"/></svg></span></a>
-    <a class="kapi" href="#islam-tarihi"><img src="/a/tarih/01.webp" width="600" height="1304" loading="lazy" alt="" style="object-position:50% 62%"><div class="mini mini-s"><b>Ebrehe Mekke’ye ne amaçla geldi?</b></div><h3>İslam ve dinler tarihini hikâye gibi okumak ister misin?</h3><p>Kısa dersler, küçük sorular. Merak ettikçe devam edersin.</p><span><img src="/a/tarih-ikon.webp" width="34" height="34" alt="">Hüccet: İslam Tarihi<svg aria-hidden="true"><use href="#ok"/></svg></span></a>
-  </div>
-</section>
+  <section class="bolum" id="lingove" aria-labelledby="h-lingove">
+    <div class="kap"><div class="lv-ic rv">
+      <div>
+        <p class="ust-not">LingoVe</p>
+        <h2 class="bas" id="h-lingove">Kilit ekranında <em class="al-l">dil öğren</em></h2>
+        <p class="acik">Bir kelime ekle, saate baktıkça öğren; süsün de yanında kalsın. Canın isterse uygulamayı aç, yağmur ya da şömine sesinde kelimeleri video izler gibi kaydır.</p>
+        <ul class="yollar">
+          <li><b>İngilizce</b><span>10.000+ kelime</span></li>
+          <li><b>Almanca</b><span>4.200+ kelime</span></li>
+          <li><b>Arapça</b><span>3.100+ kelime</span></li>
+          <li><b>YDS · IELTS</b><span>sınavına göre</span></li>
+          <li><b>Widget</b><span>kilit ve ana ekran</span></li>
+          <li><b>Oyunlar</b><span>pekiştirme</span></li>
+        </ul>
+      </div>
+      <div class="kelime">
+        <div class="tel" aria-live="polite"><div class="tel-ekran"></div></div>
+        <p class="kelime-not">Dinle, kaydet, bildiğini geç.</p>
+      </div>
+    </div></div>
+    <div class="serit rv" tabindex="0" aria-label="LingoVe görselleri">
+      <figure><img src="/a/lingove/01.webp" width="600" height="1304" alt="LingoVe: İngilizceyi kaydırarak öğren"></figure>
+      <figure><img src="/a/lingove/02.webp" width="600" height="1304" loading="lazy" alt="LingoVe: kilit ve ana ekran"></figure>
+      <figure><img src="/a/lingove/03.webp" width="600" height="1304" loading="lazy" alt="LingoVe: ezberlemek gibi değil, izlemek gibi"></figure>
+      <figure><img src="/a/lingove/04.webp" width="600" height="1304" loading="lazy" alt="LingoVe: yağmur sesinde İngilizce"></figure>
+      <figure><img src="/a/lingove/05.webp" width="600" height="1304" loading="lazy" alt="LingoVe: kar yağarken şömine başında"></figure>
+      <figure><img src="/a/lingove/06.webp" width="600" height="1304" loading="lazy" alt="LingoVe: bambaşka bir öğrenme deneyimi"></figure>
+      <figure><img src="/a/lingove/07.webp" width="600" height="1304" loading="lazy" alt="LingoVe: 10.000+ kelime"></figure>
+      <figure><img src="/a/lingove/08.webp" width="600" height="1304" loading="lazy" alt="LingoVe: 1.000 kalıp"></figure>
+      <figure><img src="/a/lingove/09.webp" width="600" height="1304" loading="lazy" alt="LingoVe: sınavına göre kelime"></figure>
+      <figure><img src="/a/lingove/10.webp" width="600" height="1304" loading="lazy" alt="LingoVe: oynayarak pekiştir"></figure>
+    </div>
+    <div class="kap serit-alt">
+      <a class="dugme d-l s-a" href="https://apps.apple.com/app/id6819282813"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
+      <span class="dugme d-y y-l s-g">Google Play’de çok yakında</span>
+      <button class="ok" type="button" data-ok="-1" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="ok" type="button" data-ok="1" aria-label="İleri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </section>
 </main>
-</div>
-
-<section class="lv" id="lingove">
-  <img class="manzara" src="/a/h/mavi.webp" width="945" height="2048" loading="lazy" alt="">
-  <div class="iki kap">
-    <div>
-      <p class="app-ad"><img src="/a/lingove-ikon.webp" width="48" height="48" alt="">LingoVe</p>
-      <h2>Kilit ekranına kelime ekle, baka baka dil öğren</h2>
-      <p class="ilk">Saate bakarsın, “sunrise” oradadır; hemen altında “gün doğumu”. Bir süre sonra yerine yenisi gelir. Ders açman, vakit ayırman gerekmez.</p>
-      <p class="ilk">Kuğun, kedin, duvar kâğıdın da yerinde kalır. Canın isterse kelimeyi ana ekranına da ekle ya da uygulamayı aç, yağmur sesinde video izler gibi kaydır.</p>
-      <div class="dugmeler">
-        <a class="dugme s-a" href="https://apps.apple.com/app/id6819282813"><svg><use href="#elma"/></svg>App Store’dan indir</a>
-        <span class="dugme s-g yak">Google Play’de çok yakında</span>
-      </div>
-    </div>
-    <div>
-      <div class="diller" role="group" aria-label="Dil seç"><button type="button" data-dil="en" aria-pressed="true">İngilizce</button><button type="button" data-dil="de" aria-pressed="false">Almanca</button><button type="button" data-dil="ar" aria-pressed="false">Arapça</button></div>
-      <p class="dil-not"></p>
-      <div class="tel"><div class="ekr">
-        <p class="gun">Cuma 1 Ocak</p>
-        <p class="saat">09:41</p>
-        <div class="sira"><div class="w w-ayet w-kel"></div><div class="w"><img src="/a/h/kugu.svg" width="60" height="60" loading="lazy" alt="Kuğu süsü"></div><div class="w"><img src="/a/h/kedi-uyku.svg" width="60" height="60" loading="lazy" alt="Uyuyan kedi süsü"></div></div>
-      </div><button class="kart" type="button" aria-label="Sıradaki kelime"></button></div>
-      <div class="alt-d"><button type="button" data-dinle>Dinle</button><button type="button" data-sonraki>Sıradaki kelime</button></div>
-    </div>
-  </div>
-  <div class="serit" tabindex="0" aria-label="LingoVe ekran görüntüleri"><img src="/a/lingove/01.webp" width="600" height="1304" loading="lazy" alt="LingoVe: İngilizceyi kaydırarak öğren"><img src="/a/lingove/02.webp" width="600" height="1304" loading="lazy" alt="LingoVe: kilit ve ana ekran"><img src="/a/lingove/03.webp" width="600" height="1304" loading="lazy" alt="LingoVe: ezberlemek gibi değil, izlemek gibi"><img src="/a/lingove/04.webp" width="600" height="1304" loading="lazy" alt="LingoVe: yağmur sesinde İngilizce"><img src="/a/lingove/05.webp" width="600" height="1304" loading="lazy" alt="LingoVe: kar yağarken şömine başında"><img src="/a/lingove/06.webp" width="600" height="1304" loading="lazy" alt="LingoVe: bambaşka bir öğrenme deneyimi"><img src="/a/lingove/07.webp" width="600" height="1304" loading="lazy" alt="LingoVe: 10.000+ kelime"><img src="/a/lingove/08.webp" width="600" height="1304" loading="lazy" alt="LingoVe: 1.000 kalıp"><img src="/a/lingove/09.webp" width="600" height="1304" loading="lazy" alt="LingoVe: sınavına göre kelime"><img src="/a/lingove/10.webp" width="600" height="1304" loading="lazy" alt="LingoVe: oynayarak pekiştir"></div>
-</section>
-
-<section class="it" id="islam-tarihi">
-  <img class="fener" src="/a/h/fener.webp" width="853" height="1844" loading="lazy" alt="">
-  <div class="iki kap">
-    <div>
-      <p class="app-ad"><img src="/a/tarih-ikon.webp" width="48" height="48" alt="">Hüccet: İslam Tarihi</p>
-      <h2>İslam tarihini roman gibi oku, oyun gibi öğren</h2>
-      <p class="ilk">Peygamberler, sahabe, büyük savaşlar, Kur’an kıssaları. Her ders kısa bir hikâye; ardından birkaç soru gelir, öğrendiğin aklında kalır.</p>
-      <p class="ilk">Dinler tarihini merak ediyorsan 348 bilgi kartı seni bekliyor: Mısır’dan Babil’e, Hindistan’dan Çin’e insanlığın inançları.</p>
-      <div class="dugmeler">
-        <a class="dugme s-a" href="https://apps.apple.com/app/id6835828332"><svg><use href="#elma"/></svg>App Store’dan indir</a>
-        <span class="dugme s-g yak">Google Play’de çok yakında</span>
-      </div>
-    </div>
-    <div class="test" aria-live="polite">
-      <div class="test-ust"><span>Bakalım biliyor musun?</span><span data-sayac></span></div>
-      <div class="test-ic"></div>
-    </div>
-  </div>
-  <div class="serit" tabindex="0" aria-label="Hüccet: İslam Tarihi ekran görüntüleri"><img src="/a/tarih/01.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: kapak"><img src="/a/tarih/02.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: yolculuk"><img src="/a/tarih/03.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: hikâye"><img src="/a/tarih/04.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: soru"><img src="/a/tarih/05.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: bilgi kartları"><img src="/a/tarih/06.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: okuma"><img src="/a/tarih/07.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: her gün"><img src="/a/tarih/08.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: seri"><img src="/a/tarih/09.webp" width="600" height="1304" loading="lazy" alt="Hüccet: İslam Tarihi: widget"></div>
-</section>
-
-<section class="son kap">
-  <h2>Hangisiyle başlıyorsun?</h2>
-  <div class="satirlar">
-    <div class="satir"><img src="/a/huccet-ikon.webp" width="60" height="60" loading="lazy" alt=""><div><h3>Hüccet</h3><p>Kilit ekranın, ana ekranın, Kur’an ve namaz vakti</p></div><div class="dugmeler"><a class="dugme s-a" href="https://apps.apple.com/app/id6792460518"><svg><use href="#elma"/></svg>App Store</a><a class="dugme s-g" href="https://play.google.com/store/apps/details?id=com.huccet.app"><svg><use href="#play"/></svg>Google Play</a></div></div>
-    <div class="satir"><img src="/a/lingove-ikon.webp" width="60" height="60" loading="lazy" alt=""><div><h3>LingoVe</h3><p>Kilit ekranında İngilizce, Almanca, Arapça</p></div><div class="dugmeler"><a class="dugme s-a" href="https://apps.apple.com/app/id6819282813"><svg><use href="#elma"/></svg>App Store</a><span class="dugme s-g yak">Google Play’de çok yakında</span></div></div>
-    <div class="satir"><img src="/a/tarih-ikon.webp" width="60" height="60" loading="lazy" alt=""><div><h3>Hüccet: İslam Tarihi</h3><p>Hikâyelerle İslam ve dinler tarihi</p></div><div class="dugmeler"><a class="dugme s-a" href="https://apps.apple.com/app/id6835828332"><svg><use href="#elma"/></svg>App Store</a><span class="dugme s-g yak">Google Play’de çok yakında</span></div></div>
-  </div>
-</section>
 
 <footer class="alt kap">
+  <a class="marka" href="/" aria-label="Hüccet ve LingoVe uygulamaları"><img src="/a/huccet-ikon.webp" width="30" height="30" alt="" loading="lazy"><img src="/a/tarih-ikon.webp" width="30" height="30" alt="" loading="lazy"><img src="/a/lingove-ikon.webp" width="30" height="30" alt="" loading="lazy"></a>
   <nav aria-label="Bağlantılar">
     <a href="https://huccet00-create.github.io/huccet-legal/gizlilik.html">Hüccet gizlilik</a>
     <a href="https://huccet00-create.github.io/huccet-legal/kosullar.html">Kullanım koşulları</a>
-    <a href="https://huccet00-create.github.io/lingove-legal/privacy.html">LingoVe gizlilik</a>
     <a href="https://huccet00-create.github.io/huccet-islam-tarihi-gizlilik/">İslam Tarihi gizlilik</a>
+    <a href="https://huccet00-create.github.io/lingove-legal/privacy.html">LingoVe gizlilik</a>
     <a href="mailto:huccet00@gmail.com">Bize yaz</a>
   </nav>
   <small>© 2026 Hüccet · LingoVe</small>
@@ -409,121 +444,132 @@ button.wg:active{transform:scale(.97)}
 
 <script>
 (()=>{
-const $=(s,k=document)=>k.querySelector(s),az=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const el=(t,c,m)=>{const e=document.createElement(t);if(c)e.className=c;if(m!=null)e.textContent=m;return e};
+const az=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* still star field behind the Hüccet part */
-const c=$('.gok canvas'),x=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);let W=0;
-function yildiz(){
-  if(innerWidth===W)return;W=innerWidth;const H=1500;
-  c.width=W*dpr;c.height=H*dpr;c.style.height=H+'px';x.setTransform(dpr,0,0,dpr,0,0);x.fillStyle='#FFF4E2';
-  for(let i=Math.min(320,W*H/4200);i>0;i--){const y=Math.pow(Math.random(),1.5)*H;x.globalAlpha=(.25+Math.random()*.7)*(1-y/H);x.beginPath();x.arc(Math.random()*W,y,Math.random()*1.05+.25,0,6.2832);x.fill()}
+/* stars + a rare shooting star */
+const c=document.querySelector('.gok canvas'),x=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);
+let W=0,H=0,S=[],k=null,sk=0;
+function kur(){
+  if(innerWidth===W)return;
+  W=innerWidth;H=Math.max(innerHeight,screen.height||0);
+  c.width=W*dpr;c.height=H*dpr;c.style.height=H+'px';x.setTransform(dpr,0,0,dpr,0,0);
+  S=[];const n=Math.min(260,Math.round(W*H/4200));
+  for(let i=0;i<n;i++)S.push({x:Math.random()*W,y:Math.pow(Math.random(),1.35)*H,r:Math.random()*1.05+.25,p:Math.random()*6.28,h:.5+Math.random()*1.5});
+  if(az)ciz(0);
 }
-addEventListener('resize',yildiz);yildiz();
+function ciz(t){
+  x.clearRect(0,0,W,H);x.fillStyle='#FFF4E2';
+  for(const s of S){x.globalAlpha=(az?.75:.3+.35*(1+Math.sin(s.p+t*.0011*s.h)))*(1-.55*s.y/H);x.beginPath();x.arc(s.x,s.y,s.r,0,6.2832);x.fill()}
+  x.globalAlpha=1;
+  if(az)return;
+  if(!k&&t-sk>8000&&Math.random()<.006){k={x:W*(.35+Math.random()*.6),y:H*Math.random()*.3,t};sk=t}
+  if(k){const q=(t-k.t)/1100;
+    if(q>=1)k=null;else{const hx=k.x-q*300,hy=k.y+q*150,L=110*(1-q*.4),g=x.createLinearGradient(hx,hy,hx+L,hy-L*.5);
+      g.addColorStop(0,'rgba(255,243,222,'+(1-q)*.9+')');g.addColorStop(1,'rgba(255,243,222,0)');
+      x.strokeStyle=g;x.lineWidth=1.3;x.lineCap='round';x.beginPath();x.moveTo(hx,hy);x.lineTo(hx+L,hy-L*.5);x.stroke()}}
+  requestAnimationFrame(ciz);
+}
+addEventListener('resize',kur);kur();if(!az)requestAnimationFrame(ciz);
 
-/* runs f every ms while e is on screen; the returned call stops it for good */
-function donsun(e,ms,f){
-  if(az||!('IntersectionObserver' in window))return()=>{};
-  let z=0;const io=new IntersectionObserver(v=>{clearInterval(z);if(v[0].isIntersecting)z=setInterval(f,ms)},{threshold:.6});io.observe(e);
-  return()=>{io.disconnect();clearInterval(z)};
-}
+/* reveal on scroll */
+const rv=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('gor');io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.06});rv.forEach(e=>io.observe(e))}
+else rv.forEach(e=>e.classList.add('gor'));
 
-/* ornaments: the two latest picks sit on the lock screen */
-const SUS=[['kugu','Kuğu'],['kedi','Kalpli kedi'],['kedi-eriste','Erişteli kedi'],['yildiz','Yıldız'],['fiyonk','Fiyonk'],['pati','Pati'],['kedi-uyku','Uyuyan kedi'],['lale','Lale']];
-const yer=document.querySelectorAll('[data-sus]'),raf=$('.susler');let takili=['kedi','kugu'],bos=0,tur=1;
-function tak(id){
-  if(!takili.includes(id)){takili[bos]=id;const g=new Image(60,60);g.src='/a/h/'+id+'.svg';g.alt='';g.className='gir';yer[bos].replaceChildren(g);bos=1-bos}
-  [...raf.children].forEach((b,i)=>b.setAttribute('aria-pressed',takili.includes(SUS[i][0])));
-}
-const susDur=donsun(yer[0],2600,()=>{tur=(tur+1)%SUS.length;tak(SUS[tur][0])});
-SUS.forEach(([id,ad])=>{const b=el('button'),g=new Image(52,52);b.type='button';b.setAttribute('aria-label',ad);g.src='/a/h/'+id+'.svg';g.alt='';b.append(g);b.onclick=()=>{susDur();tak(id)};raf.append(b)});
-tak('kugu');
+/* gallery arrows (desktop) */
+document.querySelectorAll('[data-ok]').forEach(b=>b.addEventListener('click',()=>{const sr=b.closest('section').querySelector('.serit'),f=sr.querySelector('figure');sr.scrollBy({left:+b.dataset.ok*(f.offsetWidth+12)*2,behavior:az?'auto':'smooth'})}));
 
-/* home widgets: tap the window to mark the prayer, tap the counter to count */
-const pen=$('.wg-k'),ipucu=$('.ipucu');new Image().src='/a/h/pencere-kildi.svg';
-pen.onclick=()=>{const k=pen.classList.toggle('oldu');$('img',pen).src='/a/h/pencere-'+(k?'kildi':'bekliyor')+'.svg';ipucu.textContent=k?'İkindi kılındı. Kedin de kıvrıldı, yattı.':'Kedin yine pencerede, vaktini bekliyor.'};
-const zk=$('.wg-z');let say=24;
-function zikir(){
-  let t='';for(let i=1;i<34;i++){const a=-Math.PI/2+i/34*2*Math.PI;t+='<circle cx="'+(83+34.5*Math.cos(a)).toFixed(1)+'" cy="'+(75+34.5*Math.sin(a)).toFixed(1)+'" r="2.6" fill="'+(i<=say?'#F0C896':'rgba(255,255,255,.2)')+'"/>'}
-  zk.innerHTML='<svg viewBox="0 0 166 166" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Roboto,sans-serif" aria-hidden="true"><defs><linearGradient id="zg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1C0F38"/><stop offset=".55" stop-color="#2C1859"/><stop offset="1" stop-color="#573275"/></linearGradient></defs><rect width="166" height="166" fill="url(#zg)"/><text x="83" y="25" font-size="12" font-weight="600" fill="#F0C896">Sübhanallah</text><rect x="80.1" y="36" width="5.8" height="9" rx="2.9" fill="#F0C896"/>'+t+'<text x="83" y="81" font-size="27" font-weight="800" fill="#fff">'+say+'</text><text x="83" y="93" font-size="9" font-weight="600" fill="#fff" opacity=".65">'+(say<33?33-say+' kalan':'tamam')+'</text><circle cx="83" cy="138" r="15.5" fill="#F0C896"/><path d="M83 130.5v15M75.5 138h15" stroke="#1C0F38" stroke-width="2.6" stroke-linecap="round"/></svg>';
-}
-zk.onclick=()=>{say=say<33?say+1:0;zikir();if(say===33)ipucu.textContent='33 oldu. Allah kabul etsin.'};
-zikir();
+/* live store data: Hüccet rating */
+const HID=6792460518;
+window.magaza=r=>{for(const a of (r&&r.results)||[]){
+  if(a.trackId===HID&&a.userRatingCount>=10){const p=document.querySelector('[data-puan]');
+    p.querySelector('b').textContent=(Math.round(a.averageUserRating*10)/10).toLocaleString('tr-TR',{minimumFractionDigits:1});
+    p.querySelector('span').textContent=a.userRatingCount.toLocaleString('tr-TR')}
+}};
+const j=document.createElement('script');j.async=true;j.src='https://itunes.apple.com/lookup?id='+HID+'&country=tr&callback=magaza';document.body.append(j);
 
-/* name → Arabic spelling. Table and rules are the app's own (Huccet lib/arabicName.ts) */
-const UNSUZ={b:'ب',c:'ج',ç:'ج',d:'د',f:'ف',g:'ك',ğ:'غ',h:'ه',j:'ج',k:'ك',l:'ل',m:'م',n:'ن',p:'ب',r:'ر',s:'س',ş:'ش',t:'ت',v:'و',y:'ي',z:'ز'};
-const sade=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
-function harf(ad){
-  let o='';const h=[...ad.toLocaleLowerCase('tr').normalize('NFC').replace(/[âàá]/g,'a').replace(/[îì]/g,'i').replace(/[ûù]/g,'u')];
-  h.forEach((k,i)=>{
-    if(i&&k===h[i-1]&&!UNSUZ[k])return;
-    const ilk=!i,son=i===h.length-1;
-    if(UNSUZ[k])o+=UNSUZ[k];
-    else if(k==='a')o+='ا';
-    else if(k==='e')o+=ilk?'ا':son?'ه':'';
-    else if(k==='ı'||k==='i')o+=ilk?'اي':'ي';
-    else if('oöuü'.includes(k))o+=ilk?'او':'و';
-  });
-  return o;
-}
-const gir=$('#isim'),ar=$('.hat b'),lat=$('.hat span');let tablo={};
-fetch('/a/h/isim.json').then(r=>r.json()).then(t=>{tablo=t;if(gir.value)yaz()}).catch(()=>{});
-function yaz(){
-  const ad=gir.value.trim().split(/\s+/)[0]||'Zeynep',k=sade(ad),a=(Object.hasOwn(tablo,k)&&tablo[k])||(k==='zeynep'?'زينب':harf(ad));
-  ar.textContent=a;lat.textContent=ad.toLocaleUpperCase('tr');
-  ar.style.fontSize=Math.min(31,170/Math.max(a.length,1))+'cqw';
-}
-gir.addEventListener('input',yaz);
-gir.addEventListener('keydown',e=>{if(e.key==='Enter')gir.blur()});
+/* lock screens on the cards: names, ornaments, verses and words take turns. Verses are the app's own
+   lock-screen lines (Huccet assets/ayet/kisa-tr.json), words come from LingoVe's decks */
+const SAHNE={
+ h:[['Zeynep','زينب','kugu','kedi'],{b:'Duhâ, 93/3',t:'Rabbin seni bırakmadı ve darılmadı.',s:['yildiz','kedi-uyku']},['Ömer','عمر','yildiz','pati'],{b:'Bakara, 2/186',t:'Ben kullarıma çok yakınım.',s:['kugu','kedi']},['Elif','الف','fiyonk','kedi-uyku'],{b:'Enbiyâ, 21/32',t:'Biz göğü korunmuş bir tavan yaptık.',s:['kedi','yildiz']}],
+ l:[['sunrise','gün doğumu','en'],['die Freiheit','özgürlük','de'],['أَمَل','umut','ar'],['journey','yolculuk','en'],['das Meer','deniz','de'],['قَلْب','kalp, yürek','ar']]};
+const sus=ad=>{const g=new Image(64,64);g.src='/a/h/'+ad+'.svg';g.alt='';return g};
+const SIRA={
+ h(q){if(q.b){const v=el('span','v');v.append(el('b',null,q.b),q.t);return[v,...q.s.map(sus)]}
+  const a=el('span','ar',q[1]);a.lang='ar';return[el('span','ad',q[0]),a,sus(q[2]),sus(q[3])]},
+ l(q,r){const v=el('span','v'),e=el('em',null,q[0]);e.lang=q[2];v.append(e,q[1]);r.firstElementChild.replaceWith(v);return null}};
+if(!az&&'IntersectionObserver' in window)document.querySelectorAll('[data-ks]').forEach(k=>{
+  const t=k.dataset.ks,r=k.querySelector('.ks-r');let n=0,z=0;
+  const don=()=>{n=(n+1)%SAHNE[t].length;const y=SIRA[t](SAHNE[t][n],r);if(y){r.classList.remove('gec');r.replaceChildren(...y);void r.offsetWidth;r.classList.add('gec')}else r.firstElementChild.style.animation='yuksel .5s var(--ease) both'};
+  new IntersectionObserver(v=>{clearInterval(z);if(v[0].isIntersecting)z=setInterval(don,t==='h'?3400:2600)},{threshold:.4}).observe(k)});
 
-/* LingoVe: words copied from the app's decks (Data/words_tr_*.json) */
-const DIL={
- en:{s:'en-US',n:'10.000’i aşkın kelime. YDS, YÖKDİL ve IELTS listeleri de hazır.',k:[['sunrise','/ˈsənˌɹaɪz/','gün doğumu'],['journey','/ˈdʒɜːrni/','yolculuk'],['courage','/ˈkɜːrɪdʒ/','cesaret'],['moonlight','/ˈmunˌɫaɪt/','ay ışığı']]},
- de:{s:'de-DE',n:'4.200’ü aşkın kelime. İsimler der, die, das ile birlikte.',k:[['die Freiheit','/ˈfʁaɪ̯haɪ̯t/','özgürlük'],['der Traum','/tʁaʊ̯m/','rüya; hayal'],['das Meer','/meːr/','deniz'],['die Hoffnung','/ˈhɔfnʊŋ/','umut']]},
- ar:{s:'ar-SA',n:'3.100’ü aşkın kelime. Harekesi ve okunuşuyla.',k:[['قَلْب','kalb','kalp, yürek'],['أَمَل','ʾamal','umut'],['بَحْر','baḥr','deniz'],['سَفَر','safar','yolculuk, seyahat']]}};
-const lv=$('.lv'),kart=$('.kart'),ekr=$('.ekr',lv),ses='speechSynthesis' in window;let dil='en',n=0;
-function kelime(){
-  const [w,f,m]=DIL[dil].k[n],b=el('b',null,w);b.lang=dil;if(dil==='ar')b.dir='rtl';
-  kart.classList.remove('yeni');kart.replaceChildren(b,el('i',null,f),el('em',null,m));void kart.offsetWidth;kart.classList.add('yeni');
-  const k=b.cloneNode(true);$('.w-kel').replaceChildren(k,m);
-}
-function sec(d){dil=d;n=0;$('.dil-not').textContent=DIL[d].n;ekr.style.backgroundImage='url(/a/h/lv-'+d+'.webp)';lv.querySelectorAll('[data-dil]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.dil===d));kelime()}
-const ileri=()=>{n=(n+1)%DIL[dil].k.length;kelime()},dur=donsun(kart,3200,ileri);
-lv.querySelectorAll('[data-dil]').forEach(b=>b.onclick=()=>{dur();sec(b.dataset.dil)});
-kart.onclick=$('[data-sonraki]').onclick=()=>{dur();ileri()};
-if(ses)$('[data-dinle]').onclick=()=>{dur();speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(DIL[dil].k[n][0]);u.lang=DIL[dil].s;u.rate=.85;speechSynthesis.speak(u)};
-else $('[data-dinle]').remove();
-sec('en');
-
-/* mini quiz: questions copied from the app (assets/icerik/dersler.json); first option is the right one */
+/* mini quiz — questions copied from the app (assets/icerik/dersler.json); first option is the right one */
 const Q=[
- {s:'Medine’de muhâcirleri kucaklayan Müslümanlara ne denir?',o:['Ensar','Muhâcir','Tâbiîn','Kureyş'],a:'Ensar “yardım edenler” demektir. Mekke’den göç edenlere ise muhâcir denir.'},
- {s:'Hz. Hâcer su ararken hangi iki tepe arasında gidip geldi?',o:['Safa ile Merve','Arafat ile Mina','Sevr ile Hira'],a:'Hz. Hâcer, Safa ile Merve arasında yedi kez gidip geldi. Hacılar bugün sa’y ederken aynı iki tepe arasında yürür.'},
- {s:'Ümmü Eymen’in asıl adı neydi?',o:['Bereke','Süveybe','Halîme','Sümeyye'],a:'Adı Bereke’ydi; oğlu Eymen’in adıyla Ümmü Eymen diye anıldı.'}];
-const ic=$('.test-ic'),sayac=$('[data-sayac]');let q=0,dogru=0;
-const karis=a=>a.map(v=>[Math.random(),v]).sort((p,r)=>p[0]-r[0]).map(v=>v[1]);
-const dugme=(c,m,f)=>{const b=el('button',c,m);b.type='button';b.onclick=f;return b};
+ {d:'Siyer · Kardeş Olan Şehir',s:'Medine’de muhâcirleri kucaklayan Müslümanlara ne denir?',o:['Ensar','Muhâcir','Tâbiîn','Kureyş'],a:'Ensar “yardım edenler” demektir. Mekke’den göç edenlere ise muhâcir denir.'},
+ {d:'Peygamberler · Kâbe’nin Temelleri',s:'Hz. Hâcer su ararken hangi iki tepe arasında gidip geldi?',o:['Safa ile Merve','Arafat ile Mina','Sevr ile Hira'],a:'Hz. Hâcer, Safa ile Merve arasında yedi kez gidip geldi. Hacılar bugün sa’y ederken aynı iki tepe arasında yürür.'},
+ {d:'Sahabe · İkinci Anne',s:'Ümmü Eymen’in asıl adı neydi?',o:['Bereke','Süveybe','Halîme','Sümeyye'],a:'Adı Bereke’ydi; oğlu Eymen’in adıyla Ümmü Eymen diye anıldı.'}];
+const T=document.querySelector('.test'),sayac=T.querySelector('[data-sayac]'),ad=T.querySelectorAll('.adim i');
+let ic=T.querySelector('.test-ic'),n=0,dogru=0;
+const el=(t,c,m)=>{const e=document.createElement(t);if(c)e.className=c;if(m!=null)e.textContent=m;return e};
+const karis=a=>a.map(v=>[Math.random(),v]).sort((p,q)=>p[0]-q[0]).map(v=>v[1]);
+function yeni(){const y=el('div','test-ic');ic.replaceWith(y);ic=y}
 function soru(){
-  const s=Q[q],sc=el('div','secenekler');sayac.textContent=(q+1)+'/'+Q.length;
-  karis(s.o).forEach(o=>{const b=dugme('secenek',o,()=>cevap(b,o===s.o[0]));sc.append(b)});
-  ic.replaceChildren(el('p','soru',s.s),sc);
+  const q=Q[n];yeni();sayac.textContent=(n+1)+'/'+Q.length;ad.forEach((e,i)=>e.classList.toggle('dolu',i<n));
+  ic.append(el('p','soru',q.s),el('p','ders',q.d));
+  const sc=el('div','secenekler');
+  karis(q.o).forEach((o,i)=>{const b=el('button','secenek');b.type='button';b.append(el('b',null,'ABCD'[i]),el('span',null,o));b.onclick=()=>cevap(b,o===q.o[0]);sc.append(b)});
+  ic.append(sc);
 }
 function cevap(b,ok){
-  const s=Q[q];ic.querySelectorAll('.secenek').forEach(e=>{e.disabled=true;if(e.textContent===s.o[0])e.classList.add('dogru')});
+  const q=Q[n];
+  ic.querySelectorAll('.secenek').forEach(s=>{s.disabled=true;if(s.lastChild.textContent===q.o[0])s.classList.add('dogru')});
   if(ok)dogru++;else b.classList.add('yanlis');
-  ic.append(el('p','sonuc',(ok?'Doğru! ':'Doğrusu: '+s.o[0]+'. ')+s.a),dugme('ileri',q<Q.length-1?'Sonraki soru':'Sonucu gör',()=>{q++;q<Q.length?soru():bitti()}));
+  ad[n].classList.add('dolu');
+  const p=el('p','sonuc');p.append(el('strong',null,ok?'Doğru! ':'Doğrusu: '+q.o[0]+'. '),q.a);
+  const i=el('button','ileri',n<Q.length-1?'Sonraki soru →':'Sonucu gör');i.type='button';i.onclick=()=>{n++;n<Q.length?soru():son()};
+  ic.append(p,i);
 }
-function bitti(){
-  sayac.textContent=dogru+'/'+Q.length;
-  ic.replaceChildren(el('p','soru',dogru===Q.length?'Maşallah, hepsini bildin!':'Her ders yeni bir şey öğretir.'),el('p','sonuc','Uygulamada bunun gibi 1.340 soru var.'),dugme('ileri','Baştan başla',()=>{q=dogru=0;soru()}));
+function son(){
+  yeni();sayac.textContent='';
+  const d=el('a','dugme d-t','App Store’dan indir');d.href='https://apps.apple.com/app/id6835828332';
+  const r=el('button','yeniden','Baştan başla');r.type='button';r.onclick=()=>{n=0;dogru=0;soru()};
+  ic.append(el('p','skor',dogru+'/'+Q.length),el('p','soru',dogru===Q.length?'Maşallah, hepsini bildin!':'Her ders yeni bir şey öğretir.'),el('p','sonuc','Uygulamada bunun gibi 1.340 soru var.'),d,r);
 }
 soru();
 
-/* live App Store rating for Hüccet */
-window.magaza=r=>{const a=r&&r.results&&r.results[0];if(!a||!a.userRatingCount)return;
-  $('[data-puan] b').textContent=a.averageUserRating.toLocaleString('tr-TR',{minimumFractionDigits:1,maximumFractionDigits:1});
-  $('[data-puan] span').textContent=a.userRatingCount.toLocaleString('tr-TR')};
-const j=el('script');j.async=true;j.src='https://itunes.apple.com/lookup?id=6792460518&country=tr&callback=magaza';document.body.append(j);
+/* LingoVe word card — words copied from the app (Data/words_tr_{en,de,ar}.json) */
+const L=[
+ {w:'trip',f:'/trɪp/',s:'A1',m:'yolculuk',e:'Kenji told his friends a story about his trip to India.',t:'Kenji Hindistan yolculuğu hakkında arkadaşlarına bir hikaye anlattı.',z:'arches'},
+ {w:'die Heimat',l:'de',f:'/ˈhaɪ̯ma(ː)t/',s:'A1',m:'memleket, vatan',e:'Heimat ist kein Ort. Heimat ist ein Gefühl.',t:'Vatan bir yer değil. Vatan bir duygudur.',z:'greenway'},
+ {w:'أَمَل',l:'ar',f:'ʾamal',s:'A2',m:'umut',e:'لَا تَفْقِدِ الْأَمَلَ.',t:'Umudunu kaybetme.',z:'fireside'},
+ {w:'sunrise',f:'/ˈsənˌɹaɪz/',s:'C1',m:'gün doğumu',e:'Let’s stay up all night and watch the sunrise together.',t:'Bütün gece yatmayalım ve birlikte güneşin doğuşunu izleyelim.',z:'dusk'}];
+const tel=document.querySelector('.tel'),ses='speechSynthesis' in window;
+let ek=tel.querySelector('.tel-ekran'),m=0;
+const zemin=(z,k)=>'linear-gradient(180deg,rgba(10,6,28,'+k+'),rgba(10,6,28,.12) 34%,rgba(10,6,28,.78)),url(/a/lingove/d-'+z+'.webp)';
+const ikon=(b,d,f)=>{b.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 24 24" fill="'+(f||'none')+'" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>');return b};
+function ekran(){const y=el('div','tel-ekran');ek.replaceWith(y);ek=y}
+function kelime(){
+  const q=L[m];ekran();ek.style.backgroundImage=zemin(q.z,.4);
+  if(L[m+1])new Image().src='/a/lingove/d-'+L[m+1].z+'.webp';
+  const u=el('div','tel-ust');u.append(el('span','sev',{de:'Almanca',ar:'Arapça'}[q.l]||'İngilizce'),el('span',null,(m+1)+'/'+L.length));
+  const o=el('div','tel-orta'),ok=el('div','okunus');ok.append(el('span',null,q.f));
+  if(ses){const b=ikon(el('button','ses'),'M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13');b.type='button';b.setAttribute('aria-label','Dinle');
+    b.onclick=()=>{speechSynthesis.cancel();const v=new SpeechSynthesisUtterance(q.w);v.lang={de:'de-DE',ar:'ar-SA'}[q.l]||'en-US';v.rate=.85;speechSynthesis.speak(v)};ok.append(b)}
+  const w=el('p','terim',q.w),e=el('p','ornek',q.e);w.lang=e.lang=q.l||'en';
+  o.append(w,ok,el('p','anlam',q.m),e,el('p','ceviri',q.t));
+  const a=el('div','tel-alt'),k=ikon(el('button','kaydet'),'M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z');
+  k.type='button';k.setAttribute('aria-label','Kaydet');k.setAttribute('aria-pressed','false');
+  k.onclick=()=>k.setAttribute('aria-pressed',k.getAttribute('aria-pressed')==='true'?'false':'true');
+  const g=ikon(el('button','bildim','Biliyorum'),'M5 12.5l4.5 4.5L19 7.5');g.type='button';g.onclick=()=>{m++;m<L.length?kelime():bitti()};
+  a.append(k,g);ek.append(u,o,a);
+}
+function bitti(){
+  ekran();ek.classList.add('tel-son');ek.style.backgroundImage=zemin('dusk',.7);
+  const d=el('a','dugme d-l','App Store’dan indir');d.href='https://apps.apple.com/app/id6819282813';
+  const r=el('button','yeniden','Baştan başla');r.type='button';r.onclick=()=>{m=0;kelime()};
+  ek.append(el('p','buyuk','3 dil'),el('p','son-yazi','Bunlar ilk dördü. Uygulamada binlercesi seni bekliyor.'),d,r);
+}
+kelime();
 })();
 </script>
 <script>
