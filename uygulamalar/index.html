@@ -114,11 +114,8 @@ h1 em{padding:0 .06em .09em 0;background:linear-gradient(100deg,#FFE7BF 0%,#F3CD
 @keyframes bir{0%,30%{opacity:1}36%,96%{opacity:0}100%{opacity:1}}
 @keyframes iki{0%,30%{opacity:0}36%,60%{opacity:1}66%,100%{opacity:0}}
 
-.dugme{display:none;align-items:center;justify-content:center;gap:10px;width:100%;height:52px;margin-top:14px;border:0;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dugme{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:52px;margin-top:14px;border:0;border-radius:999px;font:600 16px/1 var(--sans);cursor:pointer;-webkit-tap-highlight-color:transparent}
 .dugme svg{width:19px;height:19px}
-.ios .kopyala,.droid .ac,.kopya .kopyala{display:flex}
-.kopya .ac{display:none}
-.ac{color:#2A1546;background:linear-gradient(180deg,#FFE0C2,#F1B080);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 40px -12px rgba(255,182,140,.8)}
 .kopyala{color:#FFE0C2;background:rgba(255,224,194,.06);box-shadow:inset 0 0 0 1.5px rgba(255,200,160,.45);user-select:text;-webkit-user-select:text}
 :focus-visible{outline:2px solid var(--altin);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
@@ -161,7 +158,6 @@ h1 em{padding:0 .06em .09em 0;background:linear-gradient(100deg,#FFE7BF 0%,#F3CD
     <li><span>2</span><p>Listeden <b>Tarayıcıda aç</b> seçeneğini seç</p></li>
   </ol>
 
-  <a class="dugme ac" href="intent://huccet00-create.github.io/uygulamalar/#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end">Tarayıcıda aç</a>
   <button class="dugme kopyala" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="3"/><path d="M5 15a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2"/></svg><span aria-live="polite">Linki kopyala</span></button>
 </main>
 <script>
@@ -170,9 +166,6 @@ const k=new URLSearchParams(location.search).get('k'),link='https://huccet00-cre
 const droid=document.documentElement.classList.contains('droid');
 const say=o=>navigator.sendBeacon('https://sayac.huccet.workers.dev/o',JSON.stringify({k,o,p:droid?'android':'ios',u:''}));
 if(document.documentElement.className!=='gec')say('rehber');
-const ac=document.querySelector('.ac');ac.href=ac.href.replace('uygulamalar/#','uygulamalar/?k='+k+'#');
-/* Some apps ignore the intent link. If the page is still in front, offer the link to copy instead. */
-ac.addEventListener('click',()=>{say('dugme');setTimeout(()=>{if(!document.hidden)document.documentElement.classList.add('kopya')},1500)});
 /* Some in-app browsers block the clipboard API; fall back to a hidden field. */
 const eski=()=>{const t=document.createElement('textarea');t.value=link;t.readOnly=true;t.style.cssText='position:fixed;opacity:0;font-size:16px';document.body.append(t);t.select();t.setSelectionRange(0,link.length);const ok=document.execCommand('copy');t.remove();return ok};
 b.addEventListener('click',async()=>{
