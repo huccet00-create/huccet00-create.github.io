@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Düğme denemesi</title>
+<style>body{margin:0;padding:24px 18px;background:#0F0821;color:#F5F0E8;font:400 17px/1.4 -apple-system,Roboto,sans-serif}h1{margin:0 0 6px;font-size:24px}p{margin:0 0 18px;color:#B6A6DC}
+a{display:flex;align-items:center;justify-content:space-between;height:60px;margin-bottom:12px;padding:0 20px;border-radius:30px;background:#F1B080;color:#2A1546;font-weight:600;text-decoration:none}</style></head>
+<body><h1>Düğme denemesi</h1><p>Sırayla bas, her seferinde buraya dön. Hangisi Chrome’u ya da Safari’yi açtı?</p><div></div>
+<script>
+/* Temporary: finds out which way of leaving the in-app browser TikTok allows. */
+const s='huccet00-create.github.io/?deneme=',android=/android/i.test(navigator.userAgent);
+const yol=android?{A:'intent://'+s+'A#Intent;scheme=https;package=com.android.chrome;end',B:'googlechrome://navigate?url=https://'+s+'B',C:'https://'+s+'C',D:'intent://'+s+'D#Intent;scheme=https;package=com.sec.android.app.sbrowser;end'}
+:{A:'x-safari-https://'+s+'A',B:'googlechromes://'+s+'B',C:'https://'+s+'C'};
+for(const h in yol){const a=document.createElement('a'),d=document.createElement('span');a.href=yol[h];if(h==='C')a.target='_blank';a.append('Düğme '+h,d);
+a.addEventListener('click',()=>{d.textContent='…';setTimeout(()=>{if(d.textContent==='…')d.textContent='olmadı'},2500)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&d.textContent==='…')d.textContent='açıldı'});
+document.querySelector('div').append(a)}
+</script></body></html>

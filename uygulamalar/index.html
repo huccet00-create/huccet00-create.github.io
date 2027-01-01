@@ -166,6 +166,8 @@ const k=new URLSearchParams(location.search).get('k'),link='https://huccet00-cre
 const droid=document.documentElement.classList.contains('droid');
 const say=o=>navigator.sendBeacon('https://sayac.huccet.workers.dev/o',JSON.stringify({k,o,p:droid?'android':'ios',u:''}));
 if(document.documentElement.className!=='gec')say('rehber');
+/* Temporary: five taps on the icons open the button test page. */
+let dok=0;document.querySelector('.marka').addEventListener('click',()=>{if(++dok===5)location.href='deneme.html'});
 /* Some in-app browsers block the clipboard API; fall back to a hidden field. */
 const eski=()=>{const t=document.createElement('textarea');t.value=link;t.readOnly=true;t.style.cssText='position:fixed;opacity:0;font-size:16px';document.body.append(t);t.select();t.setSelectionRange(0,link.length);const ok=document.execCommand('copy');t.remove();return ok};
 b.addEventListener('click',async()=>{
