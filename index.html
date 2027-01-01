@@ -580,9 +580,11 @@ const PIXEL='1804098454197879';
 const utm=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
 const src=['meta','tiktok'].includes(utm)?utm:'';
 const ct=src?src+'-site':'site';
-document.querySelectorAll('a[href^="https://apps.apple.com/app/id"]').forEach(a=>{
-  const u=new URL(a.href);u.searchParams.set('pt','129182168');u.searchParams.set('ct',ct);u.searchParams.set('mt','8');a.href=u;
-});
+const APPLE='a[href^="https://apps.apple.com/app/id"]';
+const etiketle=a=>{const u=new URL(a.href);u.searchParams.set('pt','129182168');u.searchParams.set('ct',ct);u.searchParams.set('mt','8');a.href=u};
+document.querySelectorAll(APPLE).forEach(etiketle);
+/* The buttons at the end of the quiz and the word card are created later, so they are tagged on click. */
+document.addEventListener('click',e=>{const a=e.target.closest(APPLE);if(a)etiketle(a)});
 document.querySelectorAll('a[href^="https://play.google.com/store/apps/details"]').forEach(a=>{
   const u=new URL(a.href);u.searchParams.set('referrer','utm_source='+(src||'site')+'&utm_medium=site');a.href=u;
 });
