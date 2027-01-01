@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Hüccet ve LingoVe: sana değer katacak üç uygulama</title>
-<meta name="description" content="Hüccet ile Kur’an mucizeleri, matematiksel sistem, peygamberlik delilleri ve sana özel bir kilit ekranı; Hüccet: İslam Tarihi ile tarihi hikâye gibi oku; LingoVe ile kilit ekranında İngilizce, Almanca ve Arapça öğren.">
+<meta name="description" content="Hüccet ile Kur’an mucizeleri, matematiksel sistem, peygamberlik delilleri ve sana özel bir kilit ekranı; Hüccet: İslam Tarihi ile tarihi değiştiren anlara tanık ol; LingoVe ile kilit ekranında İngilizce, Almanca ve Arapça öğren.">
 <link rel="canonical" href="https://huccet00-create.github.io/">
 <meta name="theme-color" content="#0F0821">
 <meta name="color-scheme" content="dark">
@@ -86,7 +86,9 @@ h1{font:400 clamp(40px,11.4vw,92px)/.98 var(--serif);letter-spacing:-.018em}
 .app h2{margin-top:9px;font:400 clamp(28px,7.8vw,34px)/1.02 var(--serif);letter-spacing:-.01em;text-wrap:balance}
 .app-yazi{margin-top:7px;font-size:15.5px;line-height:1.42;color:rgba(245,240,232,.88)}
 .meta{margin-top:10px;font-size:13.5px;color:var(--lavanta);font-variant-numeric:tabular-nums}
-.meta b{color:var(--altin);font-weight:600}
+.puan{margin-left:auto;white-space:nowrap;font-weight:400;font-size:13.5px;color:var(--altin);font-variant-numeric:tabular-nums}
+.puan b{font-size:15px;font-weight:600}
+.puan span{color:var(--lavanta)}
 .app--t .meta{color:var(--teal-s)}
 .app--l .meta{color:var(--lila-s)}
 .app-dugme{display:grid;gap:10px;margin-top:auto;padding-top:16px}
@@ -107,11 +109,24 @@ h1{font:400 clamp(40px,11.4vw,92px)/.98 var(--serif);letter-spacing:-.018em}
 .ks-r .v em{display:block;font:400 calc(8.6*var(--c))/1.1 var(--serif);white-space:nowrap}
 .ks-r .v em[lang=ar]{font:400 calc(8*var(--c))/1.35 "Geeza Pro","Noto Naskh Arabic",serif}
 .ks-r.gec>*{animation:yuksel .6s var(--ease) both}
-.ks-it{background:radial-gradient(90% 120% at 50% 0,#24508A,#0B1730 75%)}
-.ks-it img{position:absolute;left:50%;top:calc(7*var(--c));width:calc(33*var(--c));border-radius:calc(4.4*var(--c)) calc(4.4*var(--c)) 0 0;box-shadow:0 0 0 calc(0.9*var(--c)) #05080F,0 0 0 calc(1.2*var(--c)) rgba(255,255,255,.28),0 calc(4*var(--c)) calc(9*var(--c)) rgba(0,0,0,.6)}
-.ks-it img:nth-child(1){transform:translateX(-142%) rotate(-6deg)}
-.ks-it img:nth-child(2){transform:translateX(42%) rotate(6deg)}
-.ks-it img:nth-child(3){top:calc(4*var(--c));width:calc(37*var(--c));transform:translateX(-50%)}
+/* İslam Tarihi: the app's own arched lesson covers, walking through the years */
+.ks-it{background:radial-gradient(46% 78% at 50% 56%,rgba(246,197,83,.26),rgba(246,197,83,0)),linear-gradient(180deg,#18225A,#080C1C 82%)}
+.ks-it::after{content:"";position:absolute;left:0;right:0;top:calc(39*var(--c));bottom:0;background:linear-gradient(180deg,#0C1230,#070A18);box-shadow:inset 0 1px 0 rgba(246,197,83,.34)}
+.ks-it .kemer{position:absolute;left:50%;top:calc(3*var(--c));width:calc(31.8*var(--c));height:calc(36*var(--c));margin-left:calc(-15.9*var(--c));max-width:none;transform-origin:50% 100%;transition:transform .9s var(--ease),opacity .9s ease}
+.kemer[data-o="0"]{z-index:3}
+.kemer[data-o="-1"],.kemer[data-o="1"]{z-index:2;opacity:.66}
+.kemer[data-o="-2"],.kemer[data-o="2"]{z-index:1;opacity:.36}
+.kemer[data-o="-3"],.kemer[data-o="3"]{opacity:0}
+.kemer[data-o="-1"]{transform:translateX(calc(-29.5*var(--c))) scale(.74)}
+.kemer[data-o="1"]{transform:translateX(calc(29.5*var(--c))) scale(.74)}
+.kemer[data-o="-2"]{transform:translateX(calc(-52*var(--c))) scale(.56)}
+.kemer[data-o="2"]{transform:translateX(calc(52*var(--c))) scale(.56)}
+.kemer[data-o="-3"]{transform:translateX(calc(-68*var(--c))) scale(.5)}
+.kemer[data-o="3"]{transform:translateX(calc(68*var(--c))) scale(.5)}
+.ks-it .maskot{position:absolute;z-index:5;left:calc(22.4*var(--c));top:calc(24.4*var(--c));width:calc(14.2*var(--c));height:calc(16.5*var(--c));max-width:none}
+.ks-it .olay{position:absolute;z-index:4;left:0;right:0;top:calc(39*var(--c));height:calc(9*var(--c));display:flex;align-items:center;justify-content:center;gap:calc(2.2*var(--c));white-space:nowrap;font:600 calc(3.9*var(--c))/1 var(--sans)}
+.olay b{color:#F6C553;font:400 calc(7*var(--c))/1 var(--serif)}
+.olay.gec>*{animation:yuksel .6s var(--ease) both}
 .dugme{display:flex;align-items:center;justify-content:center;gap:10px;height:54px;margin-top:18px;border-radius:999px;font:600 16.5px/1 var(--sans);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .18s ease,filter .3s ease}
 .dugme svg{width:19px;height:19px;flex:none}
 .d-h{color:#2A1546;background:linear-gradient(180deg,#FFE0C2,#F1B080);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 40px -12px rgba(255,182,140,.8)}
@@ -272,10 +287,9 @@ a.dugme[href]:active{transform:scale(.975)}
     <article class="app app--h giris g4">
       <div class="ks" data-ks="h" style="background-image:url(/a/h/gece.webp);background-position:50% 12%" aria-hidden="true"><p class="gun">Cuma 1 Ocak</p><p class="saat">17:50</p><div class="ks-r"><span class="ad">Zeynep</span><span class="ar" lang="ar">زينب</span><img src="/a/h/kugu.svg" width="64" height="64" alt=""><img src="/a/h/kedi.svg" width="64" height="64" alt=""></div></div>
       <div class="app-govde">
-          <p class="app-ad"><img src="/a/huccet-ikon.webp" width="32" height="32" alt="">Hüccet</p>
+          <p class="app-ad"><img src="/a/huccet-ikon.webp" width="32" height="32" alt="">Hüccet<span class="puan" data-puan="6792460518">★ <b>4,4</b> <span>(229)</span></span></p>
           <h2>İhtiyacın olan her şey burada</h2>
           <p class="app-yazi">Mucizeler, matematiksel sistem, peygamberlik delilleri ve sana özel bir kilit ekranı.</p>
-          <p class="meta" data-puan>★ <b>4,4</b> · <span>211</span> değerlendirme</p>
       <div class="app-dugme">
         <a class="dugme d-h s-a" href="https://apps.apple.com/app/id6792460518"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
         <a class="dugme d-p s-g" href="https://play.google.com/store/apps/details?id=com.huccet.app"><svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Google Play’den indir</a>
@@ -284,10 +298,10 @@ a.dugme[href]:active{transform:scale(.975)}
     </article>
 
     <article class="app app--t giris g5">
-      <div class="ks ks-it" aria-hidden="true"><img src="/a/h/it-yol.webp" width="420" height="683" alt=""><img src="/a/h/it-soru.webp" width="420" height="683" alt=""><img src="/a/h/it-hikaye.webp" width="420" height="683" alt=""></div>
+      <div class="ks ks-it" data-yol aria-hidden="true"><img class="kemer" data-o="3" data-yil="571" data-ad="Fil Yılı" src="/a/h/kemer/fil.svg" width="300" height="340" alt=""><img class="kemer" data-o="-3" data-yil="610" data-ad="Hira’da İlk Vahiy" src="/a/h/kemer/hira.svg" width="300" height="340" alt=""><img class="kemer" data-o="-2" data-yil="622" data-ad="Hicret" src="/a/h/kemer/hicret.svg" width="300" height="340" alt=""><img class="kemer" data-o="-1" data-yil="830" data-ad="Bağdat’ta Hikmet Evi" src="/a/h/kemer/hikmet.svg" width="300" height="340" alt=""><img class="kemer" data-o="0" data-yil="1071" data-ad="Malazgirt" src="/a/h/kemer/malazgirt.svg" width="300" height="340" alt=""><img class="kemer" data-o="1" data-yil="1187" data-ad="Kudüs’e Merhametle Giriş" src="/a/h/kemer/kudus.svg" width="300" height="340" alt=""><img class="kemer" data-o="2" data-yil="1453" data-ad="Gemiler Karadan Yürüdü" src="/a/h/kemer/halic.svg" width="300" height="340" alt=""><img class="maskot" src="/a/h/kemer/maskot.svg" width="200" height="232" alt=""><p class="olay"><b>1071</b><span>Malazgirt</span></p></div>
       <div class="app-govde">
-          <p class="app-ad"><img src="/a/tarih-ikon.webp" width="32" height="32" alt="">Hüccet: İslam Tarihi</p>
-          <h2>Tarihi hikâye gibi oku</h2>
+          <p class="app-ad"><img src="/a/tarih-ikon.webp" width="32" height="32" alt="">Hüccet: İslam Tarihi<span class="puan" data-puan="6835828332">★ <b>5,0</b> <span>(6)</span></span></p>
+          <h2>Tarihi değiştiren anlara tanık ol</h2>
           <p class="app-yazi">Hira’daki ilk vahiyden büyük savaşlara sahne sahne ilerle, dinler tarihini keşfet.</p>
           <p class="meta">224 ders · 1.340 soru</p>
       <div class="app-dugme">
@@ -300,9 +314,9 @@ a.dugme[href]:active{transform:scale(.975)}
     <article class="app app--l giris g6">
       <div class="ks" data-ks="l" style="background-image:url(/a/h/mavi.webp);background-position:50% 20%" aria-hidden="true"><p class="gun">Cuma 1 Ocak</p><p class="saat">09:41</p><div class="ks-r"><span class="v"><em lang="en">sunrise</em>gün doğumu</span><img src="/a/h/kugu.svg" width="64" height="64" alt=""><img src="/a/h/kedi-uyku.svg" width="64" height="64" alt=""></div></div>
       <div class="app-govde">
-          <p class="app-ad"><img src="/a/lingove-ikon.webp" width="32" height="32" alt="">LingoVe</p>
-          <h2>Baka baka dil öğren</h2>
-          <p class="app-yazi">Kilit ekranında kelimeler değişir, sen baktıkça öğrenirsin. İngilizce, Almanca, Arapça.</p>
+          <p class="app-ad"><img src="/a/lingove-ikon.webp" width="32" height="32" alt="">LingoVe<span class="puan" data-puan="6819282813">★ <b>4,8</b> <span>(8)</span></span></p>
+          <h2>Dil öğrenmenin en güzel yolu kilit ekranında</h2>
+          <p class="app-yazi">Telefona her baktığında yeni bir kelime görür, baktıkça öğrenirsin. İngilizce, Almanca, Arapça.</p>
           <p class="meta">3 dil · 17.000+ kelime</p>
       <div class="app-dugme">
         <a class="dugme d-l s-a" href="https://apps.apple.com/app/id6819282813"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>App Store’dan indir</a>
@@ -355,8 +369,8 @@ a.dugme[href]:active{transform:scale(.975)}
     <div class="kap"><div class="tarih-ic rv">
       <div>
         <p class="ust-not">Hüccet: İslam Tarihi</p>
-        <h2 class="bas" id="h-tarih">Tarih, <em class="al-t">hikâye hikâye</em></h2>
-        <p class="acik">Fil ordusundan büyük savaşlara, her ders kısa bir hikâye. Dinler tarihini merak ediyorsan Mısır’dan Babil’e, Hindistan’dan Çin’e bilgi kartları da burada.</p>
+        <h2 class="bas" id="h-tarih">Tarihin <em class="al-t">dönüm noktaları</em></h2>
+        <p class="acik">Fil ordusundan İstanbul’un fethine, her ders yaşanmış bir olay. Dinler tarihini merak ediyorsan Mısır’dan Babil’e, Hindistan’dan Çin’e bilgi kartları da burada.</p>
         <ul class="yollar">
           <li><b>Siyer</b><span>26 ders</span></li>
           <li><b>Peygamberler</b><span>26 ders</span></li>
@@ -482,14 +496,12 @@ else rv.forEach(e=>e.classList.add('gor'));
 /* gallery arrows (desktop) */
 document.querySelectorAll('[data-ok]').forEach(b=>b.addEventListener('click',()=>{const sr=b.closest('section').querySelector('.serit'),f=sr.querySelector('figure');sr.scrollBy({left:+b.dataset.ok*(f.offsetWidth+12)*2,behavior:az?'auto':'smooth'})}));
 
-/* live store data: Hüccet rating */
-const HID=6792460518;
-window.magaza=r=>{for(const a of (r&&r.results)||[]){
-  if(a.trackId===HID&&a.userRatingCount>=10){const p=document.querySelector('[data-puan]');
-    p.querySelector('b').textContent=(Math.round(a.averageUserRating*10)/10).toLocaleString('tr-TR',{minimumFractionDigits:1});
-    p.querySelector('span').textContent=a.userRatingCount.toLocaleString('tr-TR')}
-}};
-const j=document.createElement('script');j.async=true;j.src='https://itunes.apple.com/lookup?id='+HID+'&country=tr&callback=magaza';document.body.append(j);
+/* live store data: each app's App Store rating and count */
+window.magaza=r=>{for(const a of (r&&r.results)||[]){const p=document.querySelector('[data-puan="'+a.trackId+'"]');
+  if(!p||!a.userRatingCount)continue;
+  p.querySelector('b').textContent=(Math.round(a.averageUserRating*10)/10).toLocaleString('tr-TR',{minimumFractionDigits:1});
+  p.querySelector('span').textContent='('+a.userRatingCount.toLocaleString('tr-TR')+')'}};
+const j=document.createElement('script');j.async=true;j.src='https://itunes.apple.com/lookup?id='+[...document.querySelectorAll('[data-puan]')].map(p=>p.dataset.puan)+'&country=tr&callback=magaza';document.body.append(j);
 
 /* lock screens on the cards: names, ornaments, verses and words take turns. Verses are the app's own
    lock-screen lines (Huccet assets/ayet/kisa-tr.json), words come from LingoVe's decks */
@@ -505,6 +517,12 @@ if(!az&&'IntersectionObserver' in window)document.querySelectorAll('[data-ks]').
   const t=k.dataset.ks,r=k.querySelector('.ks-r');let n=0,z=0;
   const don=()=>{n=(n+1)%SAHNE[t].length;const y=SIRA[t](SAHNE[t][n],r);if(y){r.classList.remove('gec');r.replaceChildren(...y);void r.offsetWidth;r.classList.add('gec')}else r.firstElementChild.style.animation='yuksel .5s var(--ease) both'};
   new IntersectionObserver(v=>{clearInterval(z);if(v[0].isIntersecting)z=setInterval(don,t==='h'?3400:2600)},{threshold:.4}).observe(k)});
+
+/* İslam Tarihi card: the next year's arch steps into the middle */
+if(!az&&'IntersectionObserver' in window){
+  const k=document.querySelector('[data-yol]'),p=k.querySelector('.olay'),y=[...k.querySelectorAll('.kemer')],b=y.length;let n=y.findIndex(g=>g.dataset.o==='0'),z=0;
+  const git=()=>{n=(n+1)%b;y.forEach((g,i)=>{g.dataset.o=(i-n+3+b)%b-3});const g=y[n].dataset;p.classList.remove('gec');p.replaceChildren(el('b',null,g.yil),el('span',null,g.ad));void p.offsetWidth;p.classList.add('gec')};
+  new IntersectionObserver(v=>{clearInterval(z);if(v[0].isIntersecting)z=setInterval(git,3000)},{threshold:.4}).observe(k)}
 
 /* mini quiz — questions copied from the app (assets/icerik/dersler.json); first option is the right one */
 const Q=[
