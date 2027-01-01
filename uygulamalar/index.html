@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hüccet ve LingoVe uygulamaları</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://huccet00-create.github.io/">
+<meta name="theme-color" content="#0F0821">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock">
+<meta property="og:title" content="Hüccet ve LingoVe uygulamaları">
+<meta property="og:image" content="https://huccet00-create.github.io/og.jpg?v=2">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>
+/* TikTok bio link. In-app browsers cannot open the stores, so they get the guide below.
+   "Open in browser" reopens this same URL in Safari/Chrome, which goes straight to the site. */
+{const u=navigator.userAgent,droid=/android/i.test(u),ios=/iphone|ipad|ipod/i.test(u),
+inApp=/musical_ly|bytedance|bytelocale|trill|tiktok|instagram|fban|fbav|fb_iab|snapchat/i.test(u)||(droid&&/; wv\)/.test(u))||(ios&&!/safari\//i.test(u));
+document.documentElement.className=inApp?(droid?'droid':'ios'):'gec';
+/* k: random visitor id for the counter. It sits in the URL so Safari/Chrome continues with the same id. */
+const eski=new URLSearchParams(location.search).get('k')||'';let k=/^[a-z0-9]{10}$/.test(eski)?eski:'';
+try{k=k||localStorage.k||''}catch{}
+k=k||Array.from(crypto.getRandomValues(new Uint8Array(10)),b=>(b%36).toString(36)).join('');
+try{localStorage.k=k}catch{}
+if(inApp)history.replaceState(null,'','?k='+k);else location.replace('/?utm_source=tiktok&k='+k)}
+</script>
+<style>
+@font-face{font-family:"Instrument Serif";src:url(/a/yazi/instrument-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(/a/yazi/instrument-serif-italik.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(/a/yazi/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/a/yazi/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--gece:#0F0821;--altin:#F0C896;--lavanta:#B6A6DC;--krem:#F5F0E8;--t:8s;
+--serif:"Instrument Serif","Iowan Old Style",Georgia,serif;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--gece);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100svh;color:var(--krem);font:400 16px/1.45 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;
+background:radial-gradient(130% 60% at 50% -8%,#3B2672 0%,rgba(59,38,114,0) 62%),linear-gradient(180deg,#0F0821 0%,#170C30 45%,#1F1040 100%)}
+.gec body{visibility:hidden}
+h1,p,ol{margin:0;padding:0}
+img,svg{display:block}
+.sayfa{position:relative;width:min(100% - 32px,420px);margin-inline:auto;padding-bottom:calc(env(safe-area-inset-bottom) + 18px)}
+
+/* stars */
+.yildiz{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(1.2px 1.2px at 24px 40px,#fff,transparent),radial-gradient(1px 1px at 120px 90px,rgba(255,255,255,.8),transparent),radial-gradient(1.4px 1.4px at 178px 160px,#FFE7BF,transparent),radial-gradient(1px 1px at 66px 190px,rgba(255,255,255,.7),transparent);background-size:210px 230px;opacity:.4;animation:parla 5s ease-in-out infinite alternate}
+@keyframes parla{to{opacity:.16}}
+
+/* top row: brand on the left, arrow to the browser menu on the right */
+.ust{display:flex;align-items:flex-end;height:82px}
+.marka{display:flex;margin:0 auto 12px 0}
+.marka img{width:32px;height:32px;border-radius:9px;box-shadow:0 0 0 2px var(--gece)}
+.marka img+img{margin-left:-11px}
+.buraya{margin:0 4px 1px 0;font:italic 400 23px/1 var(--serif);color:var(--altin);animation:belir .6s .7s both}
+.ok{width:78px;height:72px;margin:0 -8px 8px 0;overflow:visible;filter:drop-shadow(0 0 12px rgba(240,200,150,.55));animation:zipla 1.3s 1.2s ease-in-out infinite alternate}
+.ok path{fill:none;stroke:var(--altin);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:ciz .8s .2s ease-out both}
+.ok path+path{animation-duration:.3s;animation-delay:.9s}
+@keyframes ciz{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0;opacity:1}}
+@keyframes zipla{to{transform:translate(5px,-8px)}}
+@keyframes belir{from{opacity:0}}
+
+h1{font:400 clamp(40px,12vw,52px)/1 var(--serif);letter-spacing:-.018em;text-align:center;margin-top:10px}
+h1 em{padding:0 .06em .09em 0;background:linear-gradient(100deg,#FFE7BF 0%,#F3CD95 40%,#E8A96A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.alt{max-width:34ch;margin:8px auto 0;text-align:center;color:var(--lavanta);font-size:15.5px;text-wrap:balance}
+
+/* looping demo; static state (reduced motion) shows the open menu */
+.maket{position:relative;width:min(62vw,31svh,270px);min-width:176px;aspect-ratio:1/1.16;margin:18px auto 0;container-type:inline-size}
+.ekran{position:absolute;inset:0;overflow:hidden;border-radius:9cqw;background:#1B1036;box-shadow:0 0 0 1.5px rgba(255,255,255,.2),0 24px 60px -18px rgba(0,0,0,.8)}
+.cubuk{display:flex;align-items:center;justify-content:space-between;height:16cqw;padding:0 5cqw;background:#F7F5FA;color:#1A1330;font:600 5cqw/1 var(--sans)}
+.cubuk svg{width:6cqw;height:6cqw}
+.nokta{position:relative;display:flex;gap:1.1cqw;padding:3cqw 1cqw}
+.nokta i{width:1.7cqw;height:1.7cqw;border-radius:50%;background:#1A1330}
+.nokta::after{content:"";position:absolute;left:50%;top:50%;width:15cqw;height:15cqw;margin:-7.5cqw;border-radius:50%;border:1cqw solid #E8A96A;opacity:0;animation:halka var(--t) infinite}
+.govde{display:grid;justify-items:center;gap:4cqw;padding-top:10cqw}
+.govde div{display:flex;gap:3cqw}
+.govde img{width:17cqw;height:17cqw;border-radius:4.4cqw}
+.govde u{height:3.4cqw;width:56cqw;border-radius:9cqw;background:rgba(255,255,255,.14)}
+.govde u+u{width:38cqw}
+.perde{position:absolute;inset:16cqw 0 0;background:rgba(5,2,14,.6);animation:perde var(--t) infinite}
+.liste{position:absolute;left:0;right:0;bottom:0;padding:5cqw 4cqw;border-radius:7cqw 7cqw 0 0;background:#F7F5FA;color:#1A1330;animation:liste var(--t) cubic-bezier(.2,.7,.2,1) infinite}
+.satir{display:flex;align-items:center;gap:4cqw;height:15cqw;padding:0 4cqw;border-radius:4cqw;font:600 6.4cqw/1 var(--sans)}
+.satir i{width:7cqw;height:7cqw;border-radius:50%;background:#DDD7E8}
+.satir u{width:38cqw;height:3.4cqw;border-radius:9cqw;background:#DDD7E8}
+.satir u.k{width:28cqw}
+.satir svg{width:7.4cqw;height:7.4cqw}
+.hedef{background:#FFDDB5;box-shadow:0 0 0 .8cqw #E8A96A;animation:hedef var(--t) infinite}
+.acik{position:absolute;inset:0;display:grid;align-content:start;gap:4cqw;padding:5cqw;background:linear-gradient(180deg,#2B1A58,#170C30);opacity:0;animation:acik var(--t) infinite}
+.adres{display:flex;align-items:center;justify-content:center;gap:2cqw;height:11cqw;margin-bottom:2cqw;border-radius:9cqw;background:rgba(255,255,255,.12);font:600 4.8cqw/1 var(--sans)}
+.adres svg{width:4.6cqw;height:4.6cqw}
+.uyg{display:flex;align-items:center;gap:4cqw;padding:3.4cqw;border-radius:6cqw;background:rgba(255,255,255,.07);font:600 5.6cqw/1 var(--sans)}
+.uyg img{width:14cqw;height:14cqw;border-radius:3.6cqw}
+.uyg b{margin-left:auto;padding:2.6cqw 4cqw;border-radius:9cqw;background:linear-gradient(180deg,#FFE0C2,#F1B080);color:#2A1546;font-size:5cqw}
+.parmak{position:absolute;left:0;top:0;width:19cqw;height:19cqw;transform:translate(68cqw,85cqw);filter:drop-shadow(0 1.5cqw 2cqw rgba(0,0,0,.45));animation:parmak var(--t) cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes parmak{
+0%,5%{transform:translate(46cqw,70cqw);opacity:0}9%{opacity:1}
+20%,22%{transform:translate(82cqw,7cqw) scale(1)}24.5%{transform:translate(82cqw,7cqw) scale(.84)}28%,36%{transform:translate(82cqw,7cqw) scale(1)}
+49%,51%{transform:translate(68cqw,85cqw) scale(1)}53.5%{transform:translate(68cqw,85cqw) scale(.84)}57%{transform:translate(68cqw,85cqw) scale(1);opacity:1}
+62%,100%{transform:translate(68cqw,92cqw);opacity:0}}
+@keyframes halka{0%,23%{opacity:0;transform:scale(.3)}25%{opacity:1}33%,100%{opacity:0;transform:scale(1.25)}}
+@keyframes perde{0%,27%{opacity:0}35%,60%{opacity:1}64%,100%{opacity:0}}
+@keyframes liste{0%,27%{transform:translateY(102%)}36%,60%{transform:none}66%,100%{transform:translateY(102%)}}
+@keyframes hedef{0%,49%{background:transparent;box-shadow:0 0 0 .8cqw transparent}54%,100%{background:#FFDDB5;box-shadow:0 0 0 .8cqw #E8A96A}}
+@keyframes acik{0%,58%{opacity:0;transform:scale(.94)}65%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+
+/* steps light up together with the demo */
+.adim{display:grid;gap:8px;margin-top:18px;list-style:none}
+.adim li{position:relative;display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 14px 6px 9px;border-radius:16px;background:rgba(255,255,255,.05);line-height:1.25}
+.adim li::before{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(240,200,150,.13);box-shadow:inset 0 0 0 1.5px rgba(240,200,150,.6);animation:bir var(--t) infinite}
+.adim li+li::before{animation-name:iki}
+.adim span{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:linear-gradient(180deg,#FFE0C2,#F1B080);color:#2A1546;font:600 16px/1 var(--sans)}
+.adim p{position:relative}
+.adim b{font-weight:600;color:#FFE7BF;white-space:nowrap}
+@keyframes bir{0%,30%{opacity:1}36%,96%{opacity:0}100%{opacity:1}}
+@keyframes iki{0%,30%{opacity:0}36%,60%{opacity:1}66%,100%{opacity:0}}
+
+.dugme{display:none;align-items:center;justify-content:center;gap:10px;width:100%;height:52px;margin-top:14px;border:0;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dugme svg{width:19px;height:19px}
+.ios .kopyala,.droid .ac{display:flex}
+.ac{color:#2A1546;background:linear-gradient(180deg,#FFE0C2,#F1B080);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 40px -12px rgba(255,182,140,.8)}
+.kopyala{color:#FFE0C2;background:rgba(255,224,194,.06);box-shadow:inset 0 0 0 1.5px rgba(255,200,160,.45);user-select:text;-webkit-user-select:text}
+:focus-visible{outline:2px solid var(--altin);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="yildiz" aria-hidden="true"></div>
+<main class="sayfa">
+  <div class="ust" aria-hidden="true">
+    <div class="marka"><img src="/a/huccet-ikon.webp" alt=""><img src="/a/tarih-ikon.webp" alt=""><img src="/a/lingove-ikon.webp" alt=""></div>
+    <span class="buraya">Buraya dokun</span>
+    <svg class="ok" viewBox="0 0 100 92"><path pathLength="1" d="M6 82C44 84 80 62 84 12"/><path pathLength="1" d="M68 26 84 9 97 28"/></svg>
+  </div>
+
+  <h1>İki dokunuş <em>kaldı</em></h1>
+  <p class="alt">Uygulama mağazası burada açılmıyor. Sayfayı tarayıcıda aç, indirme düğmeleri orada çalışır.</p>
+
+  <div class="maket" aria-hidden="true">
+    <div class="ekran">
+      <div class="cubuk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>Hüccet ve LingoVe<span class="nokta"><i></i><i></i><i></i></span></div>
+      <div class="govde"><div><img src="/a/huccet-ikon.webp" alt=""><img src="/a/tarih-ikon.webp" alt=""><img src="/a/lingove-ikon.webp" alt=""></div><u></u><u></u></div>
+      <div class="perde"></div>
+      <div class="liste">
+        <div class="satir"><i></i><u></u></div>
+        <div class="satir hedef"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c5 5.6 5 13.4 0 19M12 2.5c-5 5.6-5 13.4 0 19"/></svg>Tarayıcıda aç</div>
+        <div class="satir"><i></i><u class="k"></u></div>
+      </div>
+      <div class="acik">
+        <div class="adres"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg>Tarayıcı</div>
+        <div class="uyg"><img src="/a/huccet-ikon.webp" alt="">Hüccet<b>İndir</b></div>
+        <div class="uyg"><img src="/a/tarih-ikon.webp" alt="">İslam Tarihi<b>İndir</b></div>
+        <div class="uyg"><img src="/a/lingove-ikon.webp" alt="">LingoVe<b>İndir</b></div>
+      </div>
+    </div>
+    <svg class="parmak" viewBox="0 0 24 24"><path fill="#FFF6E9" stroke="#1A1330" stroke-width="1.4" stroke-linejoin="round" d="M6 14V4a2 2 0 0 1 4 0v5a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82z"/></svg>
+  </div>
+
+  <ol class="adim">
+    <li><span>1</span><p>Sağ üstteki <b>•••</b> simgesine dokun</p></li>
+    <li><span>2</span><p>Listeden <b>Tarayıcıda aç</b> seçeneğini seç</p></li>
+  </ol>
+
+  <a class="dugme ac" href="intent://huccet00-create.github.io/uygulamalar/#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end">Tarayıcıda aç</a>
+  <button class="dugme kopyala" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="3"/><path d="M5 15a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2"/></svg><span aria-live="polite">Linki kopyala</span></button>
+</main>
+<script>
+(()=>{
+const k=new URLSearchParams(location.search).get('k'),link='https://huccet00-create.github.io/uygulamalar/?k='+k,b=document.querySelector('.kopyala'),yazi=b.querySelector('span');
+const say=o=>navigator.sendBeacon('https://sayac.huccet.workers.dev/o',JSON.stringify({k,o,p:document.documentElement.className==='droid'?'android':'ios',u:''}));
+if(document.documentElement.className!=='gec')say('rehber');
+const ac=document.querySelector('.ac');ac.href=ac.href.replace('uygulamalar/#','uygulamalar/?k='+k+'#');ac.addEventListener('click',()=>say('dugme'));
+/* Some in-app browsers block the clipboard API; fall back to a hidden field. */
+const eski=()=>{const t=document.createElement('textarea');t.value=link;t.readOnly=true;t.style.cssText='position:fixed;opacity:0;font-size:16px';document.body.append(t);t.select();t.setSelectionRange(0,link.length);const ok=document.execCommand('copy');t.remove();return ok};
+b.addEventListener('click',async()=>{
+  say('dugme');
+  let ok;try{await navigator.clipboard.writeText(link);ok=true}catch{ok=eski()}
+  yazi.textContent=ok?'Kopyalandı, Safari’ye yapıştır':link.slice(8);
+});
+})();
+</script>
+</body>
+</html>

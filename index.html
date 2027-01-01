@@ -574,23 +574,30 @@ kelime();
 </script>
 <script>
 /* Store links: Apple campaign token + Play referrer, so App Store Connect / Play Console
-   show installs per source. Ad traffic arrives with ?utm_source=meta. Meta Pixel counts store clicks. */
+   show installs per source. Ad traffic arrives with ?utm_source=meta, the TikTok bio (uygulamalar/) with ?utm_source=tiktok. Meta Pixel counts store clicks. */
 (()=>{
 const PIXEL='1804098454197879';
-const src=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
-const ct=src==='meta'?'meta-site':'site';
+const utm=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();
+const src=['meta','tiktok'].includes(utm)?utm:'';
+const ct=src?src+'-site':'site';
 document.querySelectorAll('a[href^="https://apps.apple.com/app/id"]').forEach(a=>{
   const u=new URL(a.href);u.searchParams.set('pt','129182168');u.searchParams.set('ct',ct);u.searchParams.set('mt','8');a.href=u;
 });
 document.querySelectorAll('a[href^="https://play.google.com/store/apps/details"]').forEach(a=>{
-  const u=new URL(a.href);u.searchParams.set('referrer','utm_source='+(src==='meta'?'meta':'site')+'&utm_medium=site');a.href=u;
+  const u=new URL(a.href);u.searchParams.set('referrer','utm_source='+(src||'site')+'&utm_medium=site');a.href=u;
 });
+/* TikTok visitors: count the browser visit and store clicks (phones only) under the id the guide page gave them. */
+const k=new URLSearchParams(location.search).get('k')||'';
+const tel=document.documentElement.className.match(/droid|ios/);
+const say=(o,u)=>{if(src==='tiktok'&&k&&tel)navigator.sendBeacon('https://sayac.huccet.workers.dev/o',JSON.stringify({k,o,p:tel[0]==='droid'?'android':'ios',u}))};
+say('tarayici','');
 if(!PIXEL)return;
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init',PIXEL);fbq('track','PageView');
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="https://apps.apple.com"],a[href^="https://play.google.com"]');if(!a)return;
   const app=a.href.includes('6835828332')?'islam-tarihi':a.href.includes('6819282813')?'lingove':'huccet',store=a.href.includes('apple')?'ios':'android';
+  say('magaza',app);
   fbq('track','Lead',{content_name:app,content_category:store});
 });
 })();
